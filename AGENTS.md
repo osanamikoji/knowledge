@@ -38,15 +38,16 @@ Full reference: [guides/opencosmos-skills-reference.md](guides/opencosmos-skills
 
 ## Corpus Structure
 
-Five top-level directories, organized by the document's **relationship to knowledge**:
+Six top-level directories: four organized by the document's **relationship to knowledge**, plus `wiki/` and `quotes/`, which have shapes of their own. The canonical list is `scripts/knowledge/corpus-layout.ts`.
 
 ```
 knowledge/
 ├── sources/          Primary works — the originals
-├── commentary/       Analysis, interpretation, explanation
-├── reference/        Definitions, glossaries, specifications
+├── references/       Definitions, glossaries, specifications
 ├── guides/           Procedures, how-to, workflows
-└── collections/      Curated groupings and reading paths
+├── collections/      Curated groupings and reading paths
+├── wiki/             LLM-synthesized concept pages, entity summaries, cross-tradition connections
+└── quotes/           Attributed passages, in YAML, with provenance verdicts
 ```
 
 ### How to Choose the Right Directory
@@ -54,8 +55,8 @@ knowledge/
 When retrieving or filing documents, use this decision tree:
 
 1. **Is this the original work itself?** → `sources/`
-2. **Is this about another work — analyzing, interpreting, or connecting it?** → `commentary/`
-3. **Is this for looking up a specific fact, term, or specification?** → `reference/`
+2. **Is this about another work — analyzing, interpreting, or connecting it?** → There is no `commentary/` directory: it was struck from the canonical layout rather than created, so do not file documents under it.
+3. **Is this for looking up a specific fact, term, or specification?** → `references/`
 4. **Is this for doing something — a procedure, workflow, or tutorial?** → `guides/`
 5. **Is this a curated pathway through other documents?** → `collections/`
 
