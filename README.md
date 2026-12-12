@@ -295,7 +295,7 @@ last_reviewed: 2026-04-10           # When was this page last evaluated for fres
 open_questions:                     # Unanswered questions this page surfaces
   - Is Buddhist non-self compatible with Platonic soul?
 contradictions:                     # Where sources genuinely disagree
-  - Dhammapada: self is illusion; Phaedo: soul is immortal — unresolved
+  - "Dhammapada: self is illusion; Phaedo: soul is immortal — unresolved"
 ```
 
 **`confidence` is the key field for continual learning.** Pages begin as `speculative` when a synthesis is first proposed. As more source material confirms the synthesis, confidence is promoted to `medium` or `high`. When new evidence contradicts a page, it is marked `superseded` with a `failure_reason` note.

@@ -404,7 +404,7 @@ Re-run `npm run embed` afterwards: changing headings changes chunk IDs and conte
 
 Skills live in `.claude/skills/{skill-name}/SKILL.md`. The SKILL.md format:
 
-```yaml
+```markdown
 ---
 name: skill-name
 description: One-sentence description (appears in the skill picker)

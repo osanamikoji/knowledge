@@ -67,7 +67,7 @@ Before creating, check whether a relevant wiki page already exists:
 
 Create the file with this structure:
 
-```yaml
+```markdown
 ---
 title: "Page Title"
 role: wiki
