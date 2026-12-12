@@ -221,7 +221,7 @@ source: public-domain
 | `summary` | 1-3 sentence abstract | Free text, used for retrieval and preview |
 | `curated_at` | Date this document entered the corpus | ISO 8601 (YYYY-MM-DD) |
 | `curator` | Who prepared/curated it | Name or handle |
-| `corpus_tier` | Ethical inclusion tier | `source` (full text, public domain only), `commentary` (fair-use overview), `reference` (pointer only). See [Ethical Curation Guide](guides/opencosmos-knowledge-ethical-curation) |
+| `corpus_tier` | Ethical inclusion tier | `source` (full text, public domain only), `commentary` (fair-use overview), `reference` (pointer only). See [Ethical Curation Guide](guides/opencosmos-knowledge-ethical-curation.md) |
 | `source` | Provenance | `original`, `public-domain`, URL, or citation |
 
 ### Optional Fields
@@ -383,7 +383,7 @@ If you're authoring or curating a document for OpenCosmos Knowledge, follow thes
 
 ### Integrity
 
-- **Respect authorship rights.** Every document must declare a `corpus_tier` — `source` (full text, public domain only), `commentary` (fair-use overview of copyrighted works), or `reference` (pointer only). Copyrighted works must never enter the corpus as full-text sources. See the [Ethical Curation Guide](guides/opencosmos-knowledge-ethical-curation) for the full framework.
+- **Respect authorship rights.** Every document must declare a `corpus_tier` — `source` (full text, public domain only), `commentary` (fair-use overview of copyrighted works), or `reference` (pointer only). Copyrighted works must never enter the corpus as full-text sources. See the [Ethical Curation Guide](guides/opencosmos-knowledge-ethical-curation.md) for the full framework.
 
 - **Represent source texts faithfully.** When curating a primary source, preserve its voice and structure. Add curator notes in clearly marked sections (e.g., "Curator's Note" under a separate H2), never inline with the source text.
 
@@ -415,7 +415,7 @@ The CLI will:
 - Auto-link foundation collection placeholders
 - Create a safe git branch, commit, and push
 
-Use `--accept` to skip interactive review. Use `--pr` to auto-create a GitHub PR. Use `--dry-run` to preview without writing. See [guides/opencosmos-knowledge-publish-workflow.md](guides/opencosmos-knowledge-publish-workflow) for the full workflow.
+Use `--accept` to skip interactive review. Use `--pr` to auto-create a GitHub PR. Use `--dry-run` to preview without writing. See [guides/opencosmos-knowledge-publish-workflow.md](guides/opencosmos-knowledge-publish-workflow.md) for the full workflow.
 
 **To check corpus health:** `npm run health` shows domain coverage, role gaps, foundation progress, cross-reference integrity, islands, and import priorities.
 
