@@ -1512,7 +1512,7 @@ The next night the moon was very beautiful. As it is the delightful season, youn
 
 ---
 
-man wearing court garment and carrying bow and quiver full of arrows COURT DRESS OF MILITARY OFFICIAL (For explanation see [List of Illustrations](https://digital.library.upenn.edu/women/omori/court/ix).)
+man wearing court garment and carrying bow and quiver full of arrows COURT DRESS OF MILITARY OFFICIAL (For explanation see [List of Illustrations](https://digital.library.upenn.edu/women/omori/court/court.html#ix).)
 
 ---
 
