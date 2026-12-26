@@ -1,0 +1,30 @@
+# 元の所在: osanamikoji/knowledge quotes/carl-jung.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: コジコジ
+author: Carl Jung
+author_normalized_key: carl-jung
+tradition: psychology
+era: null
+gender: M
+quotes:
+  - id: q_0411
+    slug: null
+    text: "All the greatest and most important problems of life are fundamentally insolvable... they can never be solved, but only outgrown. This 'outgrowth' proved on further investigation to require a new level of consciousness. Some higher or wider interest appeared on the person's horizon, and through this broadening of his or her outlook the unsolvable problem lost its urgency. It was not solved logically in its own terms but faded when confronted with a new and stronger life urge."
+    text_ja: "人生の最も大きく最も重要な問題は、すべて根本的に解けない……それらは決して解かれることはなく、ただ乗り越え育つことしかできない。この「乗り越え育つこと」は、さらに調べると、新しい水準の意識を必要とすることが分かった。より高く、あるいはより広い関心がその人の地平に現れ、この見方の広がりによって、解けない問題は切迫さを失った。それはそれ自身の条件では論理的に解かれたのではなく、新しくより強い生の衝動に直面して色あせたのである。"
+    category: insight
+    keywords: [growth, life, consciousness]
+    context: Psychology
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.85
+      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Jung"
+      earliest_print_source: "Commentary on \"The Secret of the Golden Flower\" (1929), Carl Jung; Collected Works vol. 13, para. 18"
+      notes: "Genuine Jung, from his commentary on Richard Wilhelm's translation of 'The Secret of the Golden Flower' (1929), reprinted in CW 13, 'Alchemical Studies.' The quoted text is a lightly modernized rendering — Hull's translation has 'outgrowing' rather than 'outgrowth,' 'arose on the person's horizon' rather than 'appeared,' 'life-tendency' rather than 'life urge,' and does not contain 'his or her.' Source and substance are solid; the exact wording has drifted, so a copy-editor may want to restore the Hull text."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：意識、問題、成長、視野"
+  - "気づき大全候補：解くのではなく乗り越え育つこと、新しい水準の意識"
+  - "哲学大全候補：カール・ユング"
