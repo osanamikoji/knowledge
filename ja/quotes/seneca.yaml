@@ -1,0 +1,35 @@
+# 元の所在: osanamikoji/knowledge quotes/seneca.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: チョチョ
+author: Seneca
+author_normalized_key: seneca
+tradition: stoicism
+era: null
+gender: M
+quotes:
+- id: q_0087
+  slug: null
+  text: Of all people only those are at leisure who make time for philosophy, only those are really alive. For they not only keep a good watch over their own lifetimes, but they annex every age to theirs. All the years that have passed before them are added to their own. Unless we are very ungrateful, all those distinguished founders of holy creeds were born for us and prepared for us a way of life. By the toil of others we are led into the presence of things which have been brought from darkness into light. We are excluded from no age, but we have access to them all; and if we are prepared in loftiness of mind to pass beyond the narrow confines of human weakness, there is a long period of time through which we can roam.
+  text_ja: あらゆる人のうち、哲学のために時間を取る人だけが余暇を持ち、その人たちだけが本当に生きている。というのも、彼らは自分の生涯をよく見守るだけでなく、あらゆる時代を自分のものに併合するからである。彼ら以前に過ぎ去った年月はすべて、彼ら自身の年月へ加えられる。私たちがよほど恩知らずでない限り、あの神聖な信条の傑出した創始者たちは私たちのために生まれ、私たちのために生き方を整えてくれた。他者の労苦によって、私たちは闇から光へと持ち出された物事の前に導かれる。私たちはどの時代からも締め出されておらず、すべての時代へ近づくことができる。そして、もし心の高さにおいて人間の弱さの狭い限界を越えていく用意があるなら、私たちがさまようことのできる長い時がある。
+  category: insight
+  keywords:
+  - perspective
+  - learning
+  - life
+  - lifelong learner
+  context: Philosophy, Stoic, Ancient Greek, Wisdom
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: https://en.wikiquote.org/wiki/Seneca_the_Younger
+    earliest_print_source: De Brevitate Vitae (On the Shortness of Life), Seneca, c. 49 CE, ch. 14; this English wording from C. D. N. Costa's translation (Penguin, 1997)
+    notes: Genuine and correctly transcribed. This is the opening of De Brevitate Vitae 14, Seneca's argument that the philosopher annexes all past ages to his own lifetime. The English is C. D. N. Costa's Penguin translation, whose distinctive phrasing ('they annex every age to theirs', 'in loftiness of mind to pass beyond the narrow confines of human weakness') matches this text closely. Note the corpus context field says 'Ancient Greek' — Seneca was Roman and wrote in Latin.
+    reviewed_by_human: false
+connections:
+- 概念大全候補：余暇、哲学、時間、生涯、時代
+- 気づき大全候補：あらゆる時代を自分のものに併合する、闇から光へ持ち出された物事
+- 哲学大全候補：セネカ、ストア派
+- 注記：原文の context は「Philosophy, Stoic, Ancient Greek, Wisdom」のまま保持した。provenance の notes にあるとおり、セネカはローマ人でラテン語で書いた。
