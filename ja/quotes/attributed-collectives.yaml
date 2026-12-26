@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/attributed-collectives.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ
+# 訳者: コジコジ／ムゼムゼ（q_1327追加分）
 collective: attributed-collectives
 description: "Quotes attributed to a named collective source (Delphic maxim, Yoga Sutras, …). Author preserved per-quote."
 quotes:
@@ -26,7 +26,32 @@ quotes:
       earliest_print_source: "Isha Upanishad, verses 5-6 (Sanskrit, c. 6th-4th century BCE)"
       notes: "This is a genuine Upanishadic passage, not a modern pastiche. 'It moves and it moves not; it is far and it is near; it is within all this and it is outside all this' is Isha Upanishad 5 (tad ejati tan naijati / tad dure tad v antike / tad antar asya sarvasya / tad u sarvasyasya bahyatah), and 'sees all beings in the Self and the Self in all beings' is Isha Upanishad 6. The English wording here is a modern translation; I cannot identify which translator with confidence, so no translator is claimed. Confidence is high for the source text, and the corpus attribution 'Upanishads' is correct."
       reviewed_by_human: false
+  - id: q_1327
+    slug: null
+    text: "If you bring forth what is within you, what you bring forth will save you. If you do not bring forth what is within you, what you do not bring forth will destroy you."
+    text_ja: "あなたの内にあるものを表に出すなら、あなたが表に出すものがあなたを救うだろう。あなたの内にあるものを表に出さないなら、あなたが表に出さないものがあなたを滅ぼすだろう。"
+    author: The Gospel of Thomas
+    author_normalized_key: the-gospel-of-thomas
+    tradition: null
+    era: null
+    gender: M
+    category: insight
+    keywords: [destroy, share, within, self]
+    context: Christian
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.9
+      wikiquote_url: null
+      earliest_print_source: "Gospel of Thomas, saying 70 (Nag Hammadi Codex II, c. 2nd century CE); English in The Nag Hammadi Library in English, ed. James M. Robinson, 1977"
+      notes: "Saying 70 of the Coptic Gospel of Thomas, recovered at Nag Hammadi in 1945. The Coptic is damaged and translations vary considerably — several render it 'That which you have will save you if you bring it forth from yourselves; that which you do not have within you will kill you if you do not have it within you.' The elegant parallel wording in the record is one translation tradition (popularized via Elaine Pagels and Joseph Campbell), not the only one. The attribution to the text is solid; the exact English is translator-dependent."
+      reviewed_by_human: false
 connections:
   - "概念大全候補：自己、存在、恐れからの自由、一体性"
   - "気づき大全候補：すべての存在を自己のうちに見ること、内側と外側"
   - "哲学大全候補：ウパニシャッド"
+  - "概念大全候補：内なるもの、救い、滅び"
+  - "気づき大全候補：内にあるものを表に出すこと"
+  - "哲学大全候補：トマス福音書"

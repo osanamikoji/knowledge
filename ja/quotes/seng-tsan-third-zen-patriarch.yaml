@@ -1,0 +1,30 @@
+# 元の所在: osanamikoji/knowledge quotes/seng-tsan-third-zen-patriarch.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: ムゼムゼ
+author: "Seng T'san, Third Zen Patriarch"
+author_normalized_key: seng-tsan-third-zen-patriarch
+tradition: buddhism
+era: null
+gender: M
+quotes:
+  - id: q_1259
+    slug: null
+    text: "When the mind exists undisturbed in the Way, nothing in the world can offend, and when a thing can no longer offend, it ceases to exist in the old way... If you wish to move in the One Way do not dislike even the world of senses and ideas. Indeed, to accept them fully is identical with true Enlightenment."
+    text_ja: "心が道のうちに乱されずに存在するとき、世界の何ものも人を損なうことはできず、事物がもはや損なうことができなくなるとき、それは古い仕方では存在しなくなる……一つの道を進みたいなら、感覚と観念の世界さえ嫌ってはならない。実際、それらを完全に受け入れることは、真の悟りと同一である。"
+    category: spirit
+    keywords: [enlightenment, "true", self, mind, world, offend, existence, dislike, senses, ideas, thoughts, acceptance, zen, buddhism]
+    context: "Buddhism, Zen"
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.85
+      wikiquote_url: null
+      earliest_print_source: "Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century; English wording from the Richard B. Clarke translation"
+      notes: "Both halves are from the Hsin Hsin Ming, and the phrasing matches the Richard B. Clarke translation, which is the version that dominates English circulation. The traditional ascription to Sengcan, the Third Chan/Zen Patriarch, is standard but scholarly consensus doubts he actually wrote it — the text is generally dated after his lifetime. So: the document is real and the quote is genuinely in it; the named author is traditional rather than established. The two sentences are also non-adjacent in the poem and have been stitched with an ellipsis."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：心、道、悟り、受容"
+  - "気づき大全候補：損なうことのできない心、感覚と観念を受け入れること"
+  - "哲学大全候補：僧璨、信心銘"
