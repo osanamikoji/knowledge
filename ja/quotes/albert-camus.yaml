@@ -1,0 +1,30 @@
+# 元の所在: osanamikoji/knowledge quotes/albert-camus.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: ナミナミ
+author: Albert Camus
+author_normalized_key: albert-camus
+tradition: philosophy
+era: null
+gender: M
+quotes:
+  - id: q_0212
+    slug: null
+    text: "I enjoyed my own nature to the fullest, and we all know that there lies happiness although, to sooth one another mutually, we occasionally pretend to condemn such joys as selfishness."
+    text_ja: "私は自分の本性を存分に楽しんだ。そして私たちは皆、そこに幸福があることを知っている。互いをなだめるために、そうした喜びを利己主義として非難するふりを時折するにもかかわらず。"
+    category: insight
+    keywords: [enjoyment, self, selfish, happiness]
+    context: Philosopher
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.85
+      wikiquote_url: "https://en.wikiquote.org/wiki/Albert_Camus"
+      earliest_print_source: "The Fall (La Chute), Albert Camus, 1956, trans. Justin O'Brien"
+      notes: "From The Fall (La Chute, 1956), spoken by the narrator Jean-Baptiste Clamence in his monologue about the pleasures of his earlier life. The diction ('to sooth one another mutually', 'condemn such joys as selfishness') is the Justin O'Brien English translation. Important context for corpus use: this is a fictional character's self-justifying confession, not Camus speaking in his own voice — Clamence is an unreliable narrator and the novel is an indictment of exactly this posture. Attribution to Camus as author is sound; presenting it as Camus's personal counsel would misread it."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：幸福、利己主義、自己、享受"
+  - "気づき大全候補：喜びを利己主義として非難するふり"
+  - "哲学大全候補：アルベール・カミュ、転落"

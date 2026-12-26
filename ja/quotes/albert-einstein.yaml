@@ -1,0 +1,47 @@
+# 元の所在: osanamikoji/knowledge quotes/albert-einstein.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: ナミナミ
+author: Albert Einstein
+author_normalized_key: albert-einstein
+tradition: science
+era: null
+gender: M
+quotes:
+  - id: q_0178
+    slug: null
+    text: "The most beautiful thing we can experience is the mysterious. It is the source of all true art and science. He to whom the emotion is a stranger, who can no longer pause to wonder and stand wrapped in awe, is as good as dead; his eyes are closed. The insight into the mystery of life, coupled though it be with fear, has also given rise to religion. To know what is impenetrable to us really exists, manifesting itself as the highest wisdom and the most radiant beauty, which our dull faculties can comprehend only in their most primitive forms — this knowledge, this feeling is at the center of true religiousness."
+    text_ja: "私たちが経験できる最も美しいものは、神秘的なものである。それはあらゆる真の芸術と科学の源泉である。その感情に疎く、もはや立ち止まって驚き、畏敬に包まれて立つことのできない者は、死んだも同然である。彼の目は閉じている。恐れを伴いながらも、生の神秘への洞察は宗教をも生んできた。私たちに貫通できないものが本当に存在し、最高の知恵と最も輝かしい美として現れ、私たちの鈍い能力はその最も原始的な形においてしかそれを理解できないと知ること――この知識、この感情が、真の宗教性の中心にある。"
+    category: creativity
+    keywords: [mysterious, mystery, art, science, beauty, experience, "true"]
+    context: Scientist
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.92
+      wikiquote_url: "https://en.wikiquote.org/wiki/Albert_Einstein"
+      earliest_print_source: "'What I Believe,' Albert Einstein, Forum and Century, vol. 84, 1930; collected in The World As I See It, 1931 (Mein Weltbild, 1934)"
+      notes: "Genuine Einstein, and unusually well documented for him. This is the closing passage of his credo essay 'What I Believe,' published in Forum and Century in 1930 and collected in The World As I See It. The long form quoted here matches the standard English translation, including 'as good as dead; his eyes are closed' and the concluding 'this knowledge, this feeling is at the center of true religiousness.' Truncated one-line versions circulate widely, but the full passage given here is faithful."
+      reviewed_by_human: false
+  - id: q_0020
+    slug: null
+    text: "The important thing is not to stop questioning. Curiosity has its own reason for existing. One cannot help but be in awe when he contemplates the mysteries of eternity, of life, of the marvelous structure of reality. It is enough if one tries merely to comprehend a little of this mystery every day. Never lose a holy curiosity."
+    text_ja: "大事なのは問い続けることをやめないことである。好奇心には存在する固有の理由がある。永遠の、生の、現実の驚くべき構造の神秘を観想するとき、畏敬の念を抱かずにはいられない。毎日この神秘を少しでも理解しようと試みれば十分である。聖なる好奇心を決して失うな。"
+    category: spirit
+    keywords: [question, curiosity, awe, mystery, eternity, life, reality, holy, mind]
+    context: "Scientist, Theoretical Physicist"
+    favorite: true
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.9
+      wikiquote_url: "https://en.wikiquote.org/wiki/Albert_Einstein"
+      earliest_print_source: "\"Old Man's Advice to Youth: 'Never Lose a Holy Curiosity,'\" LIFE magazine, 2 May 1955, p. 64"
+      notes: "A rare case where an Einstein quotation of this kind is genuine. It comes from remarks Einstein made to William Miller, published in LIFE shortly after Einstein's death in April 1955 under the headline that itself quotes the last line. This is one of the sourced entries on Einstein's Wikiquote page rather than one of the many unsourced accretions. Wording as given matches the published version."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：神秘、畏敬、好奇心、芸術、科学、宗教性、問い"
+  - "気づき大全候補：聖なる好奇心、神秘的なもの、死んだも同然"
+  - "哲学大全候補：アルベルト・アインシュタイン"

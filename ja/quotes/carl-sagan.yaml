@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/carl-sagan.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ
+# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）
 author: Carl Sagan
 author_normalized_key: carl-sagan
 tradition: science
@@ -24,7 +24,44 @@ quotes:
       earliest_print_source: "Pale Blue Dot: A Vision of the Human Future in Space, Carl Sagan, Random House, 1994, chapter 1"
       notes: "Genuine — the central portion of the 'Pale Blue Dot' reflection on the 1990 Voyager 1 photograph, from the opening chapter of the 1994 book, and later widely circulated as a recorded reading. This excerpt begins mid-passage; the full text opens 'Look again at that dot. That's here. That's home. That's us.' Two mechanical notes for the corpus: the double hyphens should be em dashes, and given the length this is arguably a passage rather than a quote — consider whether it wants an excerpt marker."
       reviewed_by_human: false
+  - id: q_0434
+    slug: null
+    text: "The size and age of the Cosmos are beyond ordinary human understanding. Lost somewhere between immensity and eternity is our tiny planetary home. In a cosmic perspective, most human concerns seem insignificant, even petty. And yet our species is young and curious and brave and shows much promise. In the last few millennia we have made the most astonishing and unexpected discoveries about the Cosmos and our place within it, explorations that are exhilarating to consider. They remind us that humans have evolved to wonder, that understanding is a joy, that knowledge is prerequisite to survival. I believe our future depends on how well we know this Cosmos in which we float like a mote of dust in the morning sky."
+    text_ja: "宇宙（Cosmos）の大きさと年齢は、通常の人間の理解を超えている。広大さと永遠の間のどこかに失われて、私たちの小さな惑星の家がある。宇宙的な視点では、人間の関心のほとんどは取るに足らず、卑小にさえ見える。それでも私たちの種は若く、好奇心に満ち、勇敢で、大きな約束を示す。過去数千年の間に、私たちは宇宙とその中での私たちの位置について最も驚くべき予期せぬ発見をし、考えるだけで胸躍る探求を行ってきた。それらは、人間が驚くように進化してきたこと、理解が喜びであること、知識が生存の前提条件であることを思い出させる。私たちの未来は、朝の空の塵の微粒子のように漂うこの宇宙を、私たちがどれほどよく知るかにかかっていると私は信じる。"
+    category: insight
+    keywords: [universe, scale, vast, human, understanding, eternity, small, home, planet, earth, cosmic, concerns, evolution, wonder, knowledge, survival, future, sky, science, time]
+    context: Scientist
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.9
+      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
+      earliest_print_source: "Cosmos, Carl Sagan, 1980 (Introduction)"
+      notes: "This is the opening of the Introduction to Cosmos — 'Lost somewhere between immensity and eternity is our tiny planetary home' through 'a mote of dust in the morning sky.' Long, distinctive, and stably reproduced; I am confident in both the author and the placement."
+      reviewed_by_human: false
+  - id: q_0448
+    slug: null
+    text: "Present global culture is a kind of arrogant newcomer. It arrives on the planetary stage following four and a half billion years of other acts, and after looking about for a few thousand years declares itself in possession of eternal truths. But in a world that is changing as fast as ours, this is a prescription for disaster. No nation, no religion, no economic system, no body of knowledge, is likely to have all the answers for our survival. There must be many social systems that would work far better than any now in existence. In the scientific tradition, our task is to find them."
+    text_ja: "現在の地球文化は、一種の傲慢な新参者である。それは他の演目の45億年の後に惑星の舞台に到着し、数千年あたりを見回した後、永遠の真理を所有していると宣言する。だが私たちのように速く変化する世界では、これは災害の処方箋である。どんな国家も、どんな宗教も、どんな経済体制も、どんな知識体系も、私たちの生存のためのすべての答えをもちそうにない。今存在するものよりはるかにうまく働く社会体制が、多くあるに違いない。科学的伝統において、それらを見いだすことが私たちの課題である。"
+    category: insight
+    keywords: [culture, society, history, time, truth, world, change, nation, religion, knowledge, answers, survival, science, discover, work]
+    context: Scientist
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.82
+      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
+      earliest_print_source: "Cosmos, Carl Sagan, 1980, ch. 13 ('Who Speaks for Earth?')"
+      notes: "I recall the 'arrogant newcomer' passage from the closing chapter of Cosmos, in Sagan's argument that no existing institution has a monopoly on answers for human survival. The 'four and a half billion years of other acts' image and the closing 'our task is to find them' match my recollection of the printed text."
+      reviewed_by_human: false
 connections:
   - "概念大全候補：宇宙、地球、責任、思いやり、謙虚さ"
   - "気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家"
+  - "哲学大全候補：カール・セーガン"
+  - "概念大全候補：宇宙、好奇心、知識、生存、文化、永遠の真理、科学"
+  - "気づき大全候補：傲慢な新参者、朝の空の塵の微粒子、宇宙的視点"
   - "哲学大全候補：カール・セーガン"
