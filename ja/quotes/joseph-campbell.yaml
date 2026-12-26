@@ -1,0 +1,35 @@
+# 元の所在: osanamikoji/knowledge quotes/joseph-campbell.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: チョチョ
+author: Joseph Campbell
+author_normalized_key: joseph-campbell
+tradition: null
+era: null
+gender: M
+quotes:
+- id: q_0846
+  slug: null
+  text: We have not even to risk the adventure alone; for the heroes of all time have gone before us; the labyrinth is thoroughly known; we have only to follow the thread of the hero-path. And where we had thought to find an abomination, we shall find a God; where we had thought to slay another, we shall slay ourselves; where we had thought to travel outward, we shall come to the center of our own existence; where we had thought to be alone, we shall be with all the world.
+  text_ja: 私たちは冒険を一人で引き受ける必要さえない。あらゆる時代の英雄たちが私たちの前に行っており、迷宮はすっかり知られており、私たちは英雄の道の糸をたどればよいだけだからである。そして、忌むべきものを見いだすと思っていたところで神を見いだし、他者を殺すと思っていたところで自分自身を殺し、外へ旅すると思っていたところで自分自身の存在の中心へ至り、一人であると思っていたところで全世界とともにいることになる。
+  category: insight
+  keywords:
+  - journey
+  - discovery
+  - world
+  - path
+  - god
+  context: null
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.88
+    wikiquote_url: https://en.wikiquote.org/wiki/Joseph_Campbell
+    earliest_print_source: The Hero with a Thousand Faces, Joseph Campbell, 1949 (Prologue, "Myth and Dream")
+    notes: A genuine and famous passage from The Hero with a Thousand Faces, closing the 'Myth and Dream' discussion in the Prologue. The wording — thread of the hero-path, abomination/God, slay ourselves, come to the center of our own existence, be with all the world — matches the text as I know it. High confidence on book and year; the section attribution is from memory and should be spot-checked against a copy before it is treated as a page-level citation.
+    reviewed_by_human: false
+connections:
+- 概念大全候補：英雄、迷宮、冒険、神、存在の中心
+- 気づき大全候補：英雄の道の糸、一人だと思っていたところで全世界とともにいる
+- 哲学大全候補：ジョーゼフ・キャンベル、神話
