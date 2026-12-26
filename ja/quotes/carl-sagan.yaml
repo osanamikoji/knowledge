@@ -1,0 +1,30 @@
+# 元の所在: osanamikoji/knowledge quotes/carl-sagan.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: コジコジ
+author: Carl Sagan
+author_normalized_key: carl-sagan
+tradition: science
+era: null
+gender: M
+quotes:
+  - id: q_0424
+    slug: null
+    text: "The earth is a very small stage in a vast cosmic arena. Think of the rivers of blood spilled by all those generals and emperors so that in glory and in triumph they could become the momentary masters of a fraction of a dot. Think of the endless cruelties visited by the inhabitants of one corner of the dot on scarcely distinguishable inhabitants of some other corner of the dot. How frequent their misunderstandings, how eager they are to kill one another, how fervent their hatreds. Our posturings, our imagined self-importance, the delusion that we have some privileged position in the universe, are challenged by this point of pale light. Our planet is a lonely speck in the great enveloping cosmic dark. In our obscurity -- in all this vastness -- there is no hint that help will come from elsewhere to save us from ourselves. It is up to us. It's been said that astronomy is a humbling, and I might add, a character-building experience. To my mind, there is perhaps no better demonstration of the folly of human conceits than this distant image of our tiny world. To me, it underscores our responsibility to deal more kindly and compassionately with one another and to preserve and cherish that pale blue dot, the only home we've ever known."
+    text_ja: "地球は広大な宇宙の舞台におけるごく小さな舞台である。あの将軍や皇帝たちが、栄光と勝利のうちに一点のほんの一部の一時的な支配者になれるようにと流した血の川を思ってほしい。その点のある隅の住人が、別の隅のほとんど見分けのつかない住人に加えた果てしない残虐を思ってほしい。彼らの誤解はなんと頻繁で、互いを殺すことにどれほど熱心で、憎しみはどれほど燃え盛っていることか。私たちの気取り、想像上の自己の重要性、宇宙に特権的な位置をもつという妄想は、この淡い光の点によって挑まれている。私たちの惑星は、すべてを包む宇宙の闇の中の孤独な小片である。私たちの無名さの中で――この広大さすべての中で――、私たちを私たち自身から救う助けが他所から来るという兆しはない。それは私たち次第である。天文学は謙虚にさせる、そして付け加えれば人格を形づくる経験だと言われてきた。私の考えでは、私たちの小さな世界のこの遠い像ほど、人間の思い上がりの愚かさを示すものはおそらくない。私にとってそれは、互いにより優しく、より思いやりをもって接し、あの淡い青い点――私たちが知る唯一の家――を保ち慈しむ責任を際立たせる。"
+    category: insight
+    keywords: [astronomy, science, humanity, war, violence, cosmic, blood, misunderstanding, kill, death, hatred, universe, darkness, conceit, human, world, small, responsibility, kindness, compassion, relationship, home]
+    context: Scientist
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.95
+      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
+      earliest_print_source: "Pale Blue Dot: A Vision of the Human Future in Space, Carl Sagan, Random House, 1994, chapter 1"
+      notes: "Genuine — the central portion of the 'Pale Blue Dot' reflection on the 1990 Voyager 1 photograph, from the opening chapter of the 1994 book, and later widely circulated as a recorded reading. This excerpt begins mid-passage; the full text opens 'Look again at that dot. That's here. That's home. That's us.' Two mechanical notes for the corpus: the double hyphens should be em dashes, and given the length this is arguably a passage rather than a quote — consider whether it wants an excerpt marker."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：宇宙、地球、責任、思いやり、謙虚さ"
+  - "気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家"
+  - "哲学大全候補：カール・セーガン"
