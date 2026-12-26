@@ -1,0 +1,32 @@
+# 元の所在: osanamikoji/knowledge quotes/attributed-collectives.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: コジコジ
+collective: attributed-collectives
+description: "Quotes attributed to a named collective source (Delphic maxim, Yoga Sutras, …). Author preserved per-quote."
+quotes:
+  - id: q_1394
+    slug: null
+    text: "He moves and he moves not; He is far, yet is near. He is within all that is, yet is also outside. The man who sees all beings in the self, and the self in all beings, is free from all fear."
+    text_ja: "彼は動き、彼は動かない。彼は遠くにあり、しかも近くにある。彼は存在するすべての内側にあり、しかも外側にもある。すべての存在を自己のうちに見、自己をすべての存在のうちに見る者は、あらゆる恐れから自由である。"
+    author: Upanishads
+    author_normalized_key: upanishads
+    tradition: vedic
+    era: null
+    gender: null
+    category: spirit
+    keywords: [unity, oneness, movement, within, self, fear, freedom, see, perception]
+    context: Hindu
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.88
+      wikiquote_url: null
+      earliest_print_source: "Isha Upanishad, verses 5-6 (Sanskrit, c. 6th-4th century BCE)"
+      notes: "This is a genuine Upanishadic passage, not a modern pastiche. 'It moves and it moves not; it is far and it is near; it is within all this and it is outside all this' is Isha Upanishad 5 (tad ejati tan naijati / tad dure tad v antike / tad antar asya sarvasya / tad u sarvasyasya bahyatah), and 'sees all beings in the Self and the Self in all beings' is Isha Upanishad 6. The English wording here is a modern translation; I cannot identify which translator with confidence, so no translator is claimed. Confidence is high for the source text, and the corpus attribution 'Upanishads' is correct."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：自己、存在、恐れからの自由、一体性"
+  - "気づき大全候補：すべての存在を自己のうちに見ること、内側と外側"
+  - "哲学大全候補：ウパニシャッド"
