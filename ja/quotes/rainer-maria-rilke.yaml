@@ -1,0 +1,61 @@
+# 元の所在: osanamikoji/knowledge quotes/rainer-maria-rilke.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: チョチョ
+author: Rainer Maria Rilke
+author_normalized_key: rainer-maria-rilke
+tradition: null
+era: null
+gender: M
+quotes:
+- id: q_1161
+  slug: null
+  text: I beg you... to have patience with every thing unresolved in your heart and try to love the questions themselves as if they were locked rooms or books written in a very foreign language. Don't search for the answers, which could not be given to you now, because you would not be able to live them. And the point is, to live everything. Live the questions now. Perhaps then, someday far in the future, you will gradually, without ever noticing it, live your way into the answer...
+  text_ja: お願いです……あなたの心の中で未解決のままであるあらゆるものに忍耐を持ち、問いそのものを、鍵のかかった部屋や、まったく見知らぬ言葉で書かれた本のように愛そうとしてください。答えを探さないでください。今それが与えられても、あなたはそれを生きることができないでしょうから。そして要点は、すべてを生きることです。今、問いを生きてください。そうすれば、おそらく遠い将来のいつか、気づくこともなく少しずつ、あなたは答えの中へと生き進んでいくでしょう……
+  category: insight
+  keywords:
+  - questions
+  - answers
+  - life
+  - future
+  - time
+  context: Author, German
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: null
+    earliest_print_source: Letters to a Young Poet (Briefe an einen jungen Dichter), Rainer Maria Rilke, letter of 16 July 1903, Worpswede; published 1929
+    notes: The 'live the questions now' passage — the single best-known paragraph in Letters to a Young Poet, from the fourth letter. The wording here is a modern English rendering (locked rooms / books in a foreign language / live your way into the answer) and the ellipses are the compiler's, but the passage is unambiguously Rilke's.
+    reviewed_by_human: false
+- id: q_1158
+  slug: null
+  text: I do only want to advise you to keep growing quietly and seriously throughout your whole development; you cannot disturb it more rudely than by looking outward and expecting from outside replies to questions that only your inmost feeling in your most hushed hour can perhaps answer.
+  text_ja: 私があなたに助言したいのはただ、あなたの発展の全体を通して静かに真剣に成長し続けることだけです。外に目を向け、最も静かな時間のあなたの最も内なる感情だけがおそらく答えられる問いに、外からの返答を期待することほど、それを乱暴に妨げるものはありません。
+  category: insight
+  keywords:
+  - growth
+  - transformation
+  - feeling
+  - question
+  - answer
+  context: Author, German
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: null
+    earliest_print_source: Letters to a Young Poet (Briefe an einen jungen Dichter), Rainer Maria Rilke, letter of 23 April 1903; published 1929, M. D. Herter Norton translation 1934
+    notes: From Letters to a Young Poet — the letter containing the 'ripening like a tree' passage, in which Rilke advises Kappus to grow quietly and seriously and warns against looking outward for answers. The English here is the Norton translation, whose slightly archaic syntax ('I do only want to advise you') matches. Confident in the work and the correspondence; letter number given from memory as the third.
+    reviewed_by_human: false
+connections:
+- 概念大全候補（q_1161）：問い、答え、忍耐、時間、未来
+- 気づき大全候補（q_1161）：今、問いを生きる、答えの中へ生き進む
+- 哲学大全候補（q_1161）：ライナー・マリア・リルケ、『若き詩人への手紙』
+- 概念大全候補（q_1158）：成長、発展、感情、問い、答え
+- 気づき大全候補（q_1158）：静かに真剣に成長し続ける、外に答えを求めない
+- 哲学大全候補（q_1158）：ライナー・マリア・リルケ、『若き詩人への手紙』
+- 注記：q_1161 の原文「every thing」は二語のまま保持した。
