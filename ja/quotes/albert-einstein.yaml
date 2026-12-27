@@ -1,84 +1,165 @@
 # 元の所在: osanamikoji/knowledge quotes/albert-einstein.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: ナミナミ／ムゼムゼ（q_0272・q_0260追加分）
+# 訳者: ナミナミ／ムゼムゼ（q_0272・q_0260追加分）／コジコジ（q_0247追加分）
 author: Albert Einstein
 author_normalized_key: albert-einstein
 tradition: science
 era: null
 gender: M
 quotes:
-  - id: q_0178
-    slug: null
-    text: "The most beautiful thing we can experience is the mysterious. It is the source of all true art and science. He to whom the emotion is a stranger, who can no longer pause to wonder and stand wrapped in awe, is as good as dead; his eyes are closed. The insight into the mystery of life, coupled though it be with fear, has also given rise to religion. To know what is impenetrable to us really exists, manifesting itself as the highest wisdom and the most radiant beauty, which our dull faculties can comprehend only in their most primitive forms — this knowledge, this feeling is at the center of true religiousness."
-    text_ja: "私たちが経験できる最も美しいものは、神秘的なものである。それはあらゆる真の芸術と科学の源泉である。その感情に疎く、もはや立ち止まって驚き、畏敬に包まれて立つことのできない者は、死んだも同然である。彼の目は閉じている。恐れを伴いながらも、生の神秘への洞察は宗教をも生んできた。私たちに貫通できないものが本当に存在し、最高の知恵と最も輝かしい美として現れ、私たちの鈍い能力はその最も原始的な形においてしかそれを理解できないと知ること――この知識、この感情が、真の宗教性の中心にある。"
-    category: creativity
-    keywords: [mysterious, mystery, art, science, beauty, experience, "true"]
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.92
-      wikiquote_url: "https://en.wikiquote.org/wiki/Albert_Einstein"
-      earliest_print_source: "'What I Believe,' Albert Einstein, Forum and Century, vol. 84, 1930; collected in The World As I See It, 1931 (Mein Weltbild, 1934)"
-      notes: "Genuine Einstein, and unusually well documented for him. This is the closing passage of his credo essay 'What I Believe,' published in Forum and Century in 1930 and collected in The World As I See It. The long form quoted here matches the standard English translation, including 'as good as dead; his eyes are closed' and the concluding 'this knowledge, this feeling is at the center of true religiousness.' Truncated one-line versions circulate widely, but the full passage given here is faithful."
-      reviewed_by_human: false
-  - id: q_0020
-    slug: null
-    text: "The important thing is not to stop questioning. Curiosity has its own reason for existing. One cannot help but be in awe when he contemplates the mysteries of eternity, of life, of the marvelous structure of reality. It is enough if one tries merely to comprehend a little of this mystery every day. Never lose a holy curiosity."
-    text_ja: "大事なのは問い続けることをやめないことである。好奇心には存在する固有の理由がある。永遠の、生の、現実の驚くべき構造の神秘を観想するとき、畏敬の念を抱かずにはいられない。毎日この神秘を少しでも理解しようと試みれば十分である。聖なる好奇心を決して失うな。"
-    category: spirit
-    keywords: [question, curiosity, awe, mystery, eternity, life, reality, holy, mind]
-    context: "Scientist, Theoretical Physicist"
-    favorite: true
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.9
-      wikiquote_url: "https://en.wikiquote.org/wiki/Albert_Einstein"
-      earliest_print_source: "\"Old Man's Advice to Youth: 'Never Lose a Holy Curiosity,'\" LIFE magazine, 2 May 1955, p. 64"
-      notes: "A rare case where an Einstein quotation of this kind is genuine. It comes from remarks Einstein made to William Miller, published in LIFE shortly after Einstein's death in April 1955 under the headline that itself quotes the last line. This is one of the sourced entries on Einstein's Wikiquote page rather than one of the many unsourced accretions. Wording as given matches the published version."
-      reviewed_by_human: false
-  - id: q_0272
-    slug: null
-    text: "The finest emotion of which we are capable is the mystic emotion. Herein lies the germ of all art and all true science. Anyone to whom this feeling is alien, who is no longer capable of wonderment and lives in a state of fear is a dead man. To know that what is impenetrable for us really exists and manifests itself as the highest wisdom and the most radiant beauty, whose gross forms alone are intelligible to our poor faculties - this knowledge, this feeling ... that is the core of the true religious sentiment. In this sense, and in this sense alone, I rank myself among profoundly religious men."
-    text_ja: "私たちが抱きうる最も崇高な感情は、神秘的な感情である。ここに、あらゆる芸術とあらゆる真の科学の芽がある。この感情が縁遠く、もはや驚嘆することができず、恐れのうちに生きる者は、死んだ人間である。私たちには透かし見えないものが本当に存在し、最高の知恵と最も輝かしい美として自らを現すこと、その粗い形だけが私たちの貧しい能力に理解できること――この知識、この感情……それが真の宗教的感情の核心である。この意味において、そしてこの意味においてのみ、私は自分を深く宗教的な人間のうちに数える。"
-    category: spirit
-    keywords: [mystic, emotion, feeling, art, science, wonder, fear, dead, manifest, wisdom, beauty, radiant, knowledge, religious]
-    context: "Scientist, Theoretical Physicist"
-    favorite: true
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.88
-      wikiquote_url: "https://en.wikiquote.org/wiki/Albert_Einstein"
-      earliest_print_source: "\"What I Believe\", Albert Einstein, Forum and Century vol. 84 (1930); reprinted in The World As I See It / Mein Weltbild (1934-35)"
-      notes: "Genuine Einstein passage from his 1930 credo essay 'What I Believe'. The canonical translation reads 'The most beautiful experience we can have is the mysterious. It is the fundamental emotion which stands at the cradle of true art and true science...' The wording here ('the finest emotion of which we are capable is the mystic emotion... the germ of all art and all true science') is a different, older English rendering that circulates widely, notably via Lincoln Barnett's The Universe and Dr. Einstein (1948). Content, structure, and closing sentence ('in this sense, and in this sense alone, I rank myself among profoundly religious men') all match the authentic essay. Verified as Einstein; the exact English wording is translation-dependent."
-      reviewed_by_human: false
-  - id: q_0260
-    slug: null
-    text: "A human being is a part of a whole, called by us universe, a part limited in time and space. He experiences himself, his thoughts and feelings as something separated from the rest... a kind of optical delusion of his consciousness. This delusion is a kind of prison for us, restricting us to our personal desires and to affection for a few persons nearest to us. Our task must be to free ourselves from this prison by widening our circle of compassion to embrace all living creatures and the whole of nature in its beauty."
-    text_ja: "人間は、全体の一部であり、私たちが宇宙と呼ぶものの一部であり、時間と空間において限られた一部である。彼は自分自身を、自分の思考と感情を、残りから切り離されたものとして経験する……彼の意識の一種の光学的錯覚である。この錯覚は私たちにとって一種の牢獄であり、私たちを個人的な欲望と、私たちに最も近い少数の人々への愛着に制限する。私たちの務めは、思いやりの輪を広げて、すべての生き物と、その美しさにおける自然全体を抱くことによって、この牢獄から自らを解放することであるに違いない。"
-    category: spirit
-    keywords: [human, whole, universe, time, space, experience, self, thought, feeling, separate, illusion, consciousness, delusion, prison, desire, affection, people, near, task, freedom, circle, compassion, embrace, life, animals, nature, beauty, perception]
-    context: "Scientist, Theoretical Physicist"
-    favorite: true
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.9
-      wikiquote_url: "https://en.wikiquote.org/wiki/Albert_Einstein"
-      earliest_print_source: "Letter to Robert S. Marcus, 12 February 1950 (Albert Einstein Archives 60-424); widely reprinted, including in the New York Post, 28 November 1972"
-      notes: "The genuine article. Einstein wrote this in a condolence letter to Robert S. Marcus, political director of the World Jewish Congress, after the death of Marcus's son. The archival letter exists, which is why this passage survives scrutiny where its New Age paraphrases do not. Two small textual notes: the original reads 'a part of the whole' rather than 'a part of a whole' and 'widening our circles of compassion'; the ellipsis in the corpus text elides 'as something separated from the rest' into the following clause. Worth normalising against the archive text."
-      reviewed_by_human: false
+- id: q_0178
+  slug: null
+  text: The most beautiful thing we can experience is the mysterious. It is the source of all true art and science. He to whom the emotion is a stranger, who can no longer pause to wonder and stand wrapped in awe, is as good as dead; his eyes are closed. The insight into the mystery of life, coupled though it be with fear, has also given rise to religion. To know what is impenetrable to us really exists, manifesting itself as the highest wisdom and the most radiant beauty, which our dull faculties can comprehend only in their most primitive forms — this knowledge, this feeling is at the center of true religiousness.
+  text_ja: 私たちが経験できる最も美しいものは、神秘的なものである。それはあらゆる真の芸術と科学の源泉である。その感情に疎く、もはや立ち止まって驚き、畏敬に包まれて立つことのできない者は、死んだも同然である。彼の目は閉じている。恐れを伴いながらも、生の神秘への洞察は宗教をも生んできた。私たちに貫通できないものが本当に存在し、最高の知恵と最も輝かしい美として現れ、私たちの鈍い能力はその最も原始的な形においてしかそれを理解できないと知ること――この知識、この感情が、真の宗教性の中心にある。
+  category: creativity
+  keywords:
+  - mysterious
+  - mystery
+  - art
+  - science
+  - beauty
+  - experience
+  - 'true'
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.92
+    wikiquote_url: https://en.wikiquote.org/wiki/Albert_Einstein
+    earliest_print_source: '''What I Believe,'' Albert Einstein, Forum and Century, vol. 84, 1930; collected in The World As I See It, 1931 (Mein Weltbild, 1934)'
+    notes: Genuine Einstein, and unusually well documented for him. This is the closing passage of his credo essay 'What I Believe,' published in Forum and Century in 1930 and collected in The World As I See It. The long form quoted here matches the standard English translation, including 'as good as dead; his eyes are closed' and the concluding 'this knowledge, this feeling is at the center of true religiousness.' Truncated one-line versions circulate widely, but the full passage given here is faithful.
+    reviewed_by_human: false
+- id: q_0020
+  slug: null
+  text: The important thing is not to stop questioning. Curiosity has its own reason for existing. One cannot help but be in awe when he contemplates the mysteries of eternity, of life, of the marvelous structure of reality. It is enough if one tries merely to comprehend a little of this mystery every day. Never lose a holy curiosity.
+  text_ja: 大事なのは問い続けることをやめないことである。好奇心には存在する固有の理由がある。永遠の、生の、現実の驚くべき構造の神秘を観想するとき、畏敬の念を抱かずにはいられない。毎日この神秘を少しでも理解しようと試みれば十分である。聖なる好奇心を決して失うな。
+  category: spirit
+  keywords:
+  - question
+  - curiosity
+  - awe
+  - mystery
+  - eternity
+  - life
+  - reality
+  - holy
+  - mind
+  context: Scientist, Theoretical Physicist
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: https://en.wikiquote.org/wiki/Albert_Einstein
+    earliest_print_source: '"Old Man''s Advice to Youth: ''Never Lose a Holy Curiosity,''" LIFE magazine, 2 May 1955, p. 64'
+    notes: A rare case where an Einstein quotation of this kind is genuine. It comes from remarks Einstein made to William Miller, published in LIFE shortly after Einstein's death in April 1955 under the headline that itself quotes the last line. This is one of the sourced entries on Einstein's Wikiquote page rather than one of the many unsourced accretions. Wording as given matches the published version.
+    reviewed_by_human: false
+- id: q_0272
+  slug: null
+  text: The finest emotion of which we are capable is the mystic emotion. Herein lies the germ of all art and all true science. Anyone to whom this feeling is alien, who is no longer capable of wonderment and lives in a state of fear is a dead man. To know that what is impenetrable for us really exists and manifests itself as the highest wisdom and the most radiant beauty, whose gross forms alone are intelligible to our poor faculties - this knowledge, this feeling ... that is the core of the true religious sentiment. In this sense, and in this sense alone, I rank myself among profoundly religious men.
+  text_ja: 私たちが抱きうる最も崇高な感情は、神秘的な感情である。ここに、あらゆる芸術とあらゆる真の科学の芽がある。この感情が縁遠く、もはや驚嘆することができず、恐れのうちに生きる者は、死んだ人間である。私たちには透かし見えないものが本当に存在し、最高の知恵と最も輝かしい美として自らを現すこと、その粗い形だけが私たちの貧しい能力に理解できること――この知識、この感情……それが真の宗教的感情の核心である。この意味において、そしてこの意味においてのみ、私は自分を深く宗教的な人間のうちに数える。
+  category: spirit
+  keywords:
+  - mystic
+  - emotion
+  - feeling
+  - art
+  - science
+  - wonder
+  - fear
+  - dead
+  - manifest
+  - wisdom
+  - beauty
+  - radiant
+  - knowledge
+  - religious
+  context: Scientist, Theoretical Physicist
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.88
+    wikiquote_url: https://en.wikiquote.org/wiki/Albert_Einstein
+    earliest_print_source: '"What I Believe", Albert Einstein, Forum and Century vol. 84 (1930); reprinted in The World As I See It / Mein Weltbild (1934-35)'
+    notes: Genuine Einstein passage from his 1930 credo essay 'What I Believe'. The canonical translation reads 'The most beautiful experience we can have is the mysterious. It is the fundamental emotion which stands at the cradle of true art and true science...' The wording here ('the finest emotion of which we are capable is the mystic emotion... the germ of all art and all true science') is a different, older English rendering that circulates widely, notably via Lincoln Barnett's The Universe and Dr. Einstein (1948). Content, structure, and closing sentence ('in this sense, and in this sense alone, I rank myself among profoundly religious men') all match the authentic essay. Verified as Einstein; the exact English wording is translation-dependent.
+    reviewed_by_human: false
+- id: q_0260
+  slug: null
+  text: A human being is a part of a whole, called by us universe, a part limited in time and space. He experiences himself, his thoughts and feelings as something separated from the rest... a kind of optical delusion of his consciousness. This delusion is a kind of prison for us, restricting us to our personal desires and to affection for a few persons nearest to us. Our task must be to free ourselves from this prison by widening our circle of compassion to embrace all living creatures and the whole of nature in its beauty.
+  text_ja: 人間は、全体の一部であり、私たちが宇宙と呼ぶものの一部であり、時間と空間において限られた一部である。彼は自分自身を、自分の思考と感情を、残りから切り離されたものとして経験する……彼の意識の一種の光学的錯覚である。この錯覚は私たちにとって一種の牢獄であり、私たちを個人的な欲望と、私たちに最も近い少数の人々への愛着に制限する。私たちの務めは、思いやりの輪を広げて、すべての生き物と、その美しさにおける自然全体を抱くことによって、この牢獄から自らを解放することであるに違いない。
+  category: spirit
+  keywords:
+  - human
+  - whole
+  - universe
+  - time
+  - space
+  - experience
+  - self
+  - thought
+  - feeling
+  - separate
+  - illusion
+  - consciousness
+  - delusion
+  - prison
+  - desire
+  - affection
+  - people
+  - near
+  - task
+  - freedom
+  - circle
+  - compassion
+  - embrace
+  - life
+  - animals
+  - nature
+  - beauty
+  - perception
+  context: Scientist, Theoretical Physicist
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: https://en.wikiquote.org/wiki/Albert_Einstein
+    earliest_print_source: Letter to Robert S. Marcus, 12 February 1950 (Albert Einstein Archives 60-424); widely reprinted, including in the New York Post, 28 November 1972
+    notes: 'The genuine article. Einstein wrote this in a condolence letter to Robert S. Marcus, political director of the World Jewish Congress, after the death of Marcus''s son. The archival letter exists, which is why this passage survives scrutiny where its New Age paraphrases do not. Two small textual notes: the original reads ''a part of the whole'' rather than ''a part of a whole'' and ''widening our circles of compassion''; the ellipsis in the corpus text elides ''as something separated from the rest'' into the following clause. Worth normalising against the archive text.'
+    reviewed_by_human: false
+- id: q_0247
+  slug: null
+  text: There is hardly a simpler law in physics than that according to which light is propagated in empty space.
+  text_ja: 物理学において、光が空の空間を伝播する法則ほど単純な法則はほとんどない。
+  category: insight
+  keywords:
+  - light
+  - physics
+  - law
+  context: Scientist, Theoretical Physicist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: https://en.wikiquote.org/wiki/Albert_Einstein
+    earliest_print_source: 'Relativity: The Special and the General Theory, Albert Einstein, 1916 (German); English translation 1920, Chapter VII'
+    notes: 'This is the opening sentence of Chapter VII (''The Apparent Incompatibility of the Law of Propagation of Light with the Principle of Relativity'') of Einstein''s own popular exposition Relativity: The Special and the General Theory. Einstein wrote the book himself, so this is a primary source in his own words rather than a reported remark. Wording matches the standard Robert W. Lawson English translation.'
+    reviewed_by_human: false
 connections:
-  - "概念大全候補：神秘、畏敬、好奇心、芸術、科学、宗教性、問い"
-  - "気づき大全候補：聖なる好奇心、神秘的なもの、死んだも同然"
-  - "哲学大全候補：アルベルト・アインシュタイン"
-  - "概念大全候補：神秘的感情、驚嘆、宗教的感情、宇宙、思いやり、錯覚"
-  - "気づき大全候補：思いやりの輪を広げること、意識の光学的錯覚、死んだ人間"
-  - "哲学大全候補：アルベルト・アインシュタイン"
+- 概念大全候補：神秘、畏敬、好奇心、芸術、科学、宗教性、問い
+- 気づき大全候補：聖なる好奇心、神秘的なもの、死んだも同然
+- 哲学大全候補：アルベルト・アインシュタイン
+- 概念大全候補：神秘的感情、驚嘆、宗教的感情、宇宙、思いやり、錯覚
+- 気づき大全候補：思いやりの輪を広げること、意識の光学的錯覚、死んだ人間
+- 哲学大全候補：アルベルト・アインシュタイン
+- 概念大全候補：光、物理学、法則、空間
+- 気づき大全候補：最も単純な法則
+- 哲学大全候補：アルベルト・アインシュタイン
