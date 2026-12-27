@@ -1,0 +1,30 @@
+# 元の所在: osanamikoji/knowledge quotes/dostoyevsky.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: ナミナミ
+author: Dostoyevsky
+author_normalized_key: dostoyevsky
+tradition: null
+era: null
+gender: M
+quotes:
+  - id: q_0539
+    slug: null
+    text: "For the secret of a man’s being is not only to live but to have something to live for. Without a stable conception of the object of life, man would not consent to go on living, and would rather destroy himself than remain on earth, though he had bread in abundance."
+    text_ja: "人間の存在の秘密は、単に生きることだけではなく、何のために生きるかをもつことにある。人生の目的についての安定した観念なしには、人間は生き続けることに同意せず、パンが豊富にあっても、地上にとどまるよりむしろ自分を破滅させるだろう。"
+    category: insight
+    keywords: [purpose, life, death, destroy, food, bread, abundance]
+    context: "Author, Russian"
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.95
+      wikiquote_url: "https://en.wikiquote.org/wiki/Fyodor_Dostoyevsky"
+      earliest_print_source: "The Brothers Karamazov (1880), Book V, ch. 5 'The Grand Inquisitor'; Constance Garnett translation"
+      notes: "The Grand Inquisitor speaks these lines to the silent Christ. The English is Garnett's. Note for the record that this is a character's argument, and a deliberately corrosive one — the Inquisitor is making the case that people will trade freedom for bread and certainty — not Dostoevsky in his own voice. Attribution to the novel is certain."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：目的、人生、自由、パン、確実性"
+  - "気づき大全候補：何のために生きるか、パンがあっても"
+  - "哲学大全候補：フョードル・ドストエフスキー、カラマーゾフの兄弟、大審問官"

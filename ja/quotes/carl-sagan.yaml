@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/carl-sagan.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）
+# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）
 author: Carl Sagan
 author_normalized_key: carl-sagan
 tradition: science
@@ -122,6 +122,23 @@ quotes:
       earliest_print_source: "Cosmos, Carl Sagan, 1980, ch. 11 ('The Persistence of Memory')"
       notes: "The 'a book is made from a tree' passage is from the Cosmos chapter on memory, writing, and libraries. Wording matches what I know of the book. Note a stray trailing double-quote character at the end of the stored text that should be cleaned before publication."
       reviewed_by_human: false
+  - id: q_0431
+    slug: null
+    text: "The library connects us with the insight and knowledge, painfully extracted from Nature, of the greatest minds that ever were, with the best teachers, drawn from the entire planet and from all our history, to instruct us without tiring, and to inspire us to make our own contribution to the collective knowledge of the human species. I think the health of our civilization, the depth of our awareness about the underpinnings of our culture and our concern for the future can all be tested by how well we support our libraries."
+    text_ja: "図書館は私たちを、かつて存在した最も偉大な精神が自然から苦労して引き出した洞察と知識に、地球全体と私たちの全歴史から集められた最良の教師たちに結びつける。彼らは疲れることなく私たちを教え、人類の集合的知識に私たち自身の貢献をするよう私たちを鼓舞する。私たちの文明の健康、私たちの文化の基盤についての私たちの自覚の深さ、未来への私たちの関心はすべて、私たちが図書館をどれだけよく支えるかによって試すことができると思う。"
+    category: creativity
+    keywords: [library, books, learning, knowledge, nature, mind, teachers, planet, science, civilization, health, depth, awareness, culture, support]
+    context: Scientist
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.88
+      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
+      earliest_print_source: "Cosmos, Carl Sagan, 1980, ch. 11 ('The Persistence of Memory')"
+      notes: "The library passage comes from the same Cosmos chapter as the 'a book is made from a tree' text (q_0429). The two are near neighbors in the book. Wording matches my recollection of the printed text."
+      reviewed_by_human: false
 connections:
   - "概念大全候補：宇宙、地球、責任、思いやり、謙虚さ"
   - "気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家"
@@ -135,3 +152,6 @@ connections:
   - "概念大全候補：科学、霊性、謙虚さ、本、書くこと、時間"
   - "気づき大全候補：本は木から作られる、時間の束縛を破る、科学と霊性"
   - "哲学大全候補：カール・セーガン、モーハンダース・ガンディー、マーティン・ルーサー・キング・ジュニア"
+  - "概念大全候補：図書館、知識、文明、文化、集合的知識"
+  - "気づき大全候補：図書館の支え方で文明の健康を試す、最良の教師たち"
+  - "哲学大全候補：カール・セーガン"
