@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/oscar-wilde.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ
+# 訳者: コジコジ／ナミナミ（q_1098追加分）
 author: Oscar Wilde
 author_normalized_key: oscar-wilde
 tradition: null
@@ -24,7 +24,29 @@ quotes:
     earliest_print_source: The Picture of Dorian Gray, Oscar Wilde, 1890/1891; Lady Windermere's Fan, Oscar Wilde, 1892
     notes: Both halves are authentically Wilde but they are two separate quotations welded together. 'The only way to get rid of a temptation is to yield to it' is Lord Henry in Dorian Gray ch. 2; 'I can resist everything except temptation' is Lord Darlington in Lady Windermere's Fan, Act I. The record also corrupts the second line to 'buy temptation'. Recommend splitting into two records and fixing the typo.
     reviewed_by_human: false
+- id: q_1098
+  slug: null
+  text: It is only about things that do not interest one that one can give an unbiased opinion, which is no doubt the reason why an unbiased opinion is always useless.
+  text_ja: 偏見のない意見を述べることができるのは、自分が興味をもたない事柄についてだけである。それが疑いもなく、偏見のない意見が常に役に立たない理由である。
+  category: insight
+  keywords:
+  - humor
+  - opinion
+  context: Author, British
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Oscar_Wilde
+    earliest_print_source: '''The Critic as Artist'', in Intentions, Oscar Wilde, 1891'
+    notes: 'Genuine Wilde, from the Gilbert-Ernest dialogue in The Critic as Artist. Note the wording drift: Wilde''s sentence ends ''an unbiased opinion is always absolutely valueless,'' not ''always useless.'' Recommend restoring ''absolutely valueless'' if the corpus wants the authorial text. Source itself is not in doubt.'
+    reviewed_by_human: false
 connections:
 - 概念大全候補：誘惑、抵抗、屈服
 - 気づき大全候補：誘惑以外のすべてに抵抗できる
 - 哲学大全候補：オスカー・ワイルド
+- 概念大全候補（q_1098）：偏見、意見、興味、公平さ
+- 気づき大全候補（q_1098）：興味のないことだけ公平になれる
+- 哲学大全候補（q_1098）：オスカー・ワイルド

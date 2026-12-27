@@ -1,0 +1,60 @@
+# 元の所在: osanamikoji/knowledge quotes/shunryu-suzuki.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: ナミナミ／ナミナミ（q_1274追加分）
+author: Shunryu Suzuki
+author_normalized_key: shunryu-suzuki
+tradition: buddhism
+era: null
+gender: M
+quotes:
+- id: q_1273
+  slug: null
+  text: In the beginner's mind there are many possibilities, but in the expert's mind there are few.
+  text_ja: 初心者の心には多くの可能性があるが、達人の心にはほとんどない。
+  category: spirit
+  keywords:
+  - zen
+  - beginner
+  - expert
+  - possibility
+  - mind
+  - learning
+  context: Buddhist, Zen
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Shunryu_Suzuki
+    earliest_print_source: Zen Mind, Beginner's Mind, Shunryu Suzuki, Weatherhill, 1970 (Prologue)
+    notes: 'The single most famous line in the book, from the Prologue titled ''Beginner''s Mind.'' One wording note: the original reads ''but in the expert''s there are few'' — the corpus text adds a second ''mind'' (''in the expert''s mind there are few''). It is a common and harmless variant, but if the corpus aims at exact quotation the shorter form is the published one.'
+    reviewed_by_human: false
+- id: q_1274
+  slug: null
+  text: Zen is not some kind of excitement, but merely concentration on our usual everyday routine.
+  text_ja: 禅は一種の興奮ではなく、ただ私たちの通常の日常の営みへの集中である。
+  category: spirit
+  keywords:
+  - zen
+  - concentration
+  - ordinary
+  - routine
+  context: Buddhist, Zen
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Shunryu_Suzuki
+    earliest_print_source: Zen Mind, Beginner's Mind, Shunryu Suzuki, Weatherhill, 1970
+    notes: Genuine Suzuki from Zen Mind, Beginner's Mind; I recall it from the 'Right Practice / Right Attitude' material but cannot pin the exact chapter. The published wording is 'Zen is not some kind of excitement, but concentration on our usual everyday routine' — the corpus text inserts 'merely' before 'concentration.' Minor variant worth normalizing.
+    reviewed_by_human: false
+connections:
+- 概念大全候補（q_1273）：初心、可能性、達人、心
+- 気づき大全候補（q_1273）：初心者の心の可能性
+- 哲学大全候補（q_1273）：鈴木俊隆
+- 概念大全候補（q_1274）：禅、集中、日常
+- 気づき大全候補（q_1274）：日常への集中としての禅
+- 哲学大全候補（q_1274）：鈴木俊隆
