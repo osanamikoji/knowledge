@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/carl-sagan.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）／チョチョ（q_0443追加分）／ナミナミ（q_0446追加分）／ナミナミ（q_0432追加分）／ナミナミ（q_0422追加分）／ナミナミ（q_0439追加分）
+# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）／チョチョ（q_0443追加分）／ナミナミ（q_0446追加分）／ナミナミ（q_0432追加分）／ナミナミ（q_0422追加分）／ナミナミ（q_0439追加分）／ナミナミ（q_0425追加分）／ナミナミ（q_0437追加分）
 author: Carl Sagan
 author_normalized_key: carl-sagan
 tradition: science
@@ -360,6 +360,48 @@ quotes:
     earliest_print_source: 'The Demon-Haunted World: Science as a Candle in the Dark, Carl Sagan, 1995, ch. 2 (''Science and Hope'')'
     notes: I recall this sentence from The Demon-Haunted World, in the discussion of why nature repeatedly outruns human intuition. The leading 'But' indicates it has been lifted mid-paragraph; the corpus may want to drop it. Confident in author and book, slightly less so in the exact chapter.
     reviewed_by_human: false
+- id: q_0425
+  slug: null
+  text: For small creatures such as we the vastness is bearable only through love.
+  text_ja: 私たちのような小さな生き物にとって、広大さは愛を通じてのみ耐えられる。
+  category: insight
+  keywords:
+  - small
+  - animals
+  - love
+  - vast
+  - relationship
+  context: Scientist
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.92
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Contact, Carl Sagan, 1985 (dedication to Ann Druyan)
+    notes: This is the dedication line of Sagan's novel Contact (Simon & Schuster, 1985), addressed to Ann Druyan. I recall it as printed dedication text rather than narrative prose, and the wording circulates unchanged. Strong, stable attribution.
+    reviewed_by_human: false
+- id: q_0437
+  slug: null
+  text: We are a way for the cosmos to know itself.
+  text_ja: 私たちは、宇宙が自分自身を知るための一つの方法である。
+  category: insight
+  keywords:
+  - universe
+  - self
+  - knowledge
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.92
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Cosmos, Carl Sagan, 1980, ch. 13 ('Who Speaks for Earth?')
+    notes: From the closing chapter of Cosmos, in the passage beginning 'We are the local embodiment of a Cosmos grown to self-awareness.' Also spoken in the Cosmos television series (1980). One of the best-documented Sagan lines.
+    reviewed_by_human: false
 connections:
 - 概念大全候補：宇宙、地球、責任、思いやり、謙虚さ
 - 気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家
@@ -391,3 +433,9 @@ connections:
 - 概念大全候補（q_0439）：自然、想像、繊細さ
 - 気づき大全候補（q_0439）：想像を超える自然の繊細さ
 - 哲学大全候補（q_0439）：カール・セーガン
+- 概念大全候補（q_0425）：広大さ、愛、小ささ
+- 気づき大全候補（q_0425）：愛を通じて耐える広大さ
+- 哲学大全候補（q_0425）：カール・セーガン
+- 概念大全候補（q_0437）：宇宙、自己認識、知ること
+- 気づき大全候補（q_0437）：宇宙が自分を知る方法
+- 哲学大全候補（q_0437）：カール・セーガン

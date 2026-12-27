@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/paulo-coelho.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ
+# 訳者: コジコジ／ナミナミ（q_1133追加分）
 author: Paulo Coelho
 author_normalized_key: paulo-coelho
 tradition: null
@@ -24,7 +24,30 @@ quotes:
       earliest_print_source: "O Alquimista (The Alchemist), Paulo Coelho, 1988"
       notes: "This is from 'The Alchemist'. The vocabulary is internal to that novel — 'the Soul of the World' is the book's own term, and the beginner's-luck / severe-testing motif is stated by the alchemist to Santiago near the end of the journey. The final sentence ('the darkest hour of the night comes just before the dawn') also appears in the novel. Quoted here with a minor grammatical slip ('come' for 'comes') relative to the standard English translation."
       reviewed_by_human: false
+  - id: q_1133
+    slug: null
+    text: It’s the possibility of having a dream come true that makes life interesting.
+    text_ja: 夢が叶う可能性があることが、人生を面白くする。
+    category: creativity
+    keywords:
+    - dream
+    - possibility
+    - life
+    context: Author,
+    favorite: true
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.9
+      wikiquote_url: https://en.wikiquote.org/wiki/Paulo_Coelho
+      earliest_print_source: O Alquimista (The Alchemist), Paulo Coelho, 1988
+      notes: A well-known line from 'The Alchemist', spoken by Melchizedek, the old king of Salem, early in the novel. Attribution is uncontested and the line is traceable to the text itself rather than only to quote collections.
+      reviewed_by_human: false
 connections:
   - "概念大全候補：夢、試練、世界の魂、探求"
   - "気づき大全候補：夜明け前の最も暗い時間、初心者の幸運"
   - "哲学大全候補：パウロ・コエーリョ"
+  - 概念大全候補（q_1133）：夢、可能性、人生
+  - 気づき大全候補（q_1133）：夢の可能性が人生を面白くする
+  - 哲学大全候補（q_1133）：パウロ・コエーリョ

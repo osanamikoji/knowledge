@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/william-blake.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: チョチョ
+# 訳者: チョチョ／ナミナミ（q_1446追加分）
 author: William Blake
 author_normalized_key: william-blake
 tradition: literature
@@ -25,8 +25,31 @@ quotes:
     earliest_print_source: Auguries of Innocence, William Blake, written c. 1803, first published 1863 in Gilchrist's Life of William Blake
     notes: 'The opening quatrain of Auguries of Innocence, from the Pickering Manuscript. Attribution is beyond dispute. Two transcription defects in the corpus text should be fixed before publication: ''infintiy'' is a typo for ''infinity'', and Blake''s text reads ''a Wild Flower'' (two words) not ''a wildflower''. Blake''s line breaks are four lines, not two; the canonical text is ''To see a World in a Grain of Sand / And a Heaven in a Wild Flower, / Hold Infinity in the palm of your hand / And Eternity in an hour.'''
     reviewed_by_human: false
+- id: q_1446
+  slug: null
+  text: No bird soars too high, if he soars with his own wings.
+  text_ja: 自分の翼で舞い上がるなら、どんな鳥も高く舞い上がりすぎることはない。
+  category: insight
+  keywords:
+  - bird
+  - fly
+  - wings
+  context: null
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/William_Blake
+    earliest_print_source: The Marriage of Heaven and Hell, William Blake, c. 1790-1793 ('Proverbs of Hell')
+    notes: 'A genuine Proverb of Hell from The Marriage of Heaven and Hell. Original: ''No bird soars too high, if he soars with his own wings.'' Quoted here exactly.'
+    reviewed_by_human: false
 connections:
 - 概念大全候補：世界、天国、無限、永遠、時間
 - 気づき大全候補：一粒の砂の中の世界、一時間の中の永遠
 - 哲学大全候補：ウィリアム・ブレイク
 - 注記：原文の「infintiy」は「infinity」の誤記、「wildflower」は原典では「Wild Flower」とprovenanceが指摘している。原文はそのまま保持し、訳は意図された語に沿った。
+- 概念大全候補（q_1446）：鳥、翼、高さ、自己
+- 気づき大全候補（q_1446）：自分の翼で舞う鳥
+- 哲学大全候補（q_1446）：ウィリアム・ブレイク
