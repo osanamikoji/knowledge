@@ -1,0 +1,37 @@
+# 元の所在: osanamikoji/knowledge quotes/herman-hesse.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: コジコジ
+author: Herman Hesse
+author_normalized_key: herman-hesse
+tradition: null
+era: null
+gender: M
+quotes:
+- id: q_0729
+  slug: null
+  text: The world is not imperfect or slowly evolving along a path to perfection. No, it is perfect every moment. Every sin already carries grace in it.
+  text_ja: 世界は不完全でも、完全への道をゆっくり進化しているのでもない。いや、それはあらゆる瞬間に完全である。あらゆる罪はすでにその中に恩寵を担っている。
+  category: spirit
+  keywords:
+  - world
+  - perfection
+  - imperfect
+  - evolution
+  - moment
+  - sin
+  - grace
+  context: null
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: null
+    earliest_print_source: 'Siddhartha, Hermann Hesse, 1922 (English: Hilda Rosner trans., New Directions, 1951)'
+    notes: 'Genuine Hesse. This is from Siddhartha, in the closing conversation where Siddhartha speaks to Govinda by the river; the Rosner translation runs close to ''the world is not imperfect or slowly evolving along a long path to perfection... it is perfect at every moment; every sin already carries grace within it.'' Exact wording varies by translation. Author field should read ''Hermann Hesse'' (two n''s). | Suggested reattribution: Hermann Hesse (spelling correction, same person)'
+    reviewed_by_human: false
+connections:
+- 概念大全候補：完全性、罪、恩寵、世界
+- 気づき大全候補：あらゆる瞬間に完全である
+- 哲学大全候補：ヘルマン・ヘッセ
