@@ -1,0 +1,38 @@
+# 元の所在: osanamikoji/knowledge quotes/buckminster-fuller.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: コジコジ
+author: Buckminster Fuller
+author_normalized_key: buckminster-fuller
+tradition: philosophy
+era: null
+gender: M
+quotes:
+- id: q_0386
+  slug: null
+  text: We are not going to be able to operate our Spaceship Earth successfully nor for much longer unless we see it as a whole spaceship and our fate as common. It has to be everybody or nobody.
+  text_ja: 私たちは宇宙船地球を全体の宇宙船として見て、私たちの運命を共通のものと見ない限り、それをうまく、あるいはこれ以上長く運航することはできないだろう。すべてか、無かでなければならない。
+  category: relationships
+  keywords:
+  - earth
+  - survival
+  - perception
+  - see
+  - connection
+  - interdependence
+  - united
+  - community
+  context: Philosopher, Architect
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Buckminster_Fuller
+    earliest_print_source: Operating Manual for Spaceship Earth, R. Buckminster Fuller, 1969
+    notes: Core Fuller, and the 'Spaceship Earth' framing plus the closing 'It has to be everybody or nobody' are both signature formulations of his from this period. I place the passage in 'Operating Manual for Spaceship Earth' (1969); Fuller also repeated the 'everybody or nobody' line in later lectures and in 'Critical Path' (1981), so the exact wording here may reflect one of those restatements rather than the 1969 text verbatim.
+    reviewed_by_human: false
+connections:
+- 概念大全候補：宇宙船地球、共通の運命、全体、地球
+- 気づき大全候補：すべてか無か
+- 哲学大全候補：バックミンスター・フラー
