@@ -1,157 +1,287 @@
 # 元の所在: osanamikoji/knowledge quotes/carl-sagan.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）
+# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）／チョチョ（q_0443追加分）
 author: Carl Sagan
 author_normalized_key: carl-sagan
 tradition: science
 era: null
 gender: M
 quotes:
-  - id: q_0424
-    slug: null
-    text: "The earth is a very small stage in a vast cosmic arena. Think of the rivers of blood spilled by all those generals and emperors so that in glory and in triumph they could become the momentary masters of a fraction of a dot. Think of the endless cruelties visited by the inhabitants of one corner of the dot on scarcely distinguishable inhabitants of some other corner of the dot. How frequent their misunderstandings, how eager they are to kill one another, how fervent their hatreds. Our posturings, our imagined self-importance, the delusion that we have some privileged position in the universe, are challenged by this point of pale light. Our planet is a lonely speck in the great enveloping cosmic dark. In our obscurity -- in all this vastness -- there is no hint that help will come from elsewhere to save us from ourselves. It is up to us. It's been said that astronomy is a humbling, and I might add, a character-building experience. To my mind, there is perhaps no better demonstration of the folly of human conceits than this distant image of our tiny world. To me, it underscores our responsibility to deal more kindly and compassionately with one another and to preserve and cherish that pale blue dot, the only home we've ever known."
-    text_ja: "地球は広大な宇宙の舞台におけるごく小さな舞台である。あの将軍や皇帝たちが、栄光と勝利のうちに一点のほんの一部の一時的な支配者になれるようにと流した血の川を思ってほしい。その点のある隅の住人が、別の隅のほとんど見分けのつかない住人に加えた果てしない残虐を思ってほしい。彼らの誤解はなんと頻繁で、互いを殺すことにどれほど熱心で、憎しみはどれほど燃え盛っていることか。私たちの気取り、想像上の自己の重要性、宇宙に特権的な位置をもつという妄想は、この淡い光の点によって挑まれている。私たちの惑星は、すべてを包む宇宙の闇の中の孤独な小片である。私たちの無名さの中で――この広大さすべての中で――、私たちを私たち自身から救う助けが他所から来るという兆しはない。それは私たち次第である。天文学は謙虚にさせる、そして付け加えれば人格を形づくる経験だと言われてきた。私の考えでは、私たちの小さな世界のこの遠い像ほど、人間の思い上がりの愚かさを示すものはおそらくない。私にとってそれは、互いにより優しく、より思いやりをもって接し、あの淡い青い点――私たちが知る唯一の家――を保ち慈しむ責任を際立たせる。"
-    category: insight
-    keywords: [astronomy, science, humanity, war, violence, cosmic, blood, misunderstanding, kill, death, hatred, universe, darkness, conceit, human, world, small, responsibility, kindness, compassion, relationship, home]
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.95
-      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
-      earliest_print_source: "Pale Blue Dot: A Vision of the Human Future in Space, Carl Sagan, Random House, 1994, chapter 1"
-      notes: "Genuine — the central portion of the 'Pale Blue Dot' reflection on the 1990 Voyager 1 photograph, from the opening chapter of the 1994 book, and later widely circulated as a recorded reading. This excerpt begins mid-passage; the full text opens 'Look again at that dot. That's here. That's home. That's us.' Two mechanical notes for the corpus: the double hyphens should be em dashes, and given the length this is arguably a passage rather than a quote — consider whether it wants an excerpt marker."
-      reviewed_by_human: false
-  - id: q_0434
-    slug: null
-    text: "The size and age of the Cosmos are beyond ordinary human understanding. Lost somewhere between immensity and eternity is our tiny planetary home. In a cosmic perspective, most human concerns seem insignificant, even petty. And yet our species is young and curious and brave and shows much promise. In the last few millennia we have made the most astonishing and unexpected discoveries about the Cosmos and our place within it, explorations that are exhilarating to consider. They remind us that humans have evolved to wonder, that understanding is a joy, that knowledge is prerequisite to survival. I believe our future depends on how well we know this Cosmos in which we float like a mote of dust in the morning sky."
-    text_ja: "宇宙（Cosmos）の大きさと年齢は、通常の人間の理解を超えている。広大さと永遠の間のどこかに失われて、私たちの小さな惑星の家がある。宇宙的な視点では、人間の関心のほとんどは取るに足らず、卑小にさえ見える。それでも私たちの種は若く、好奇心に満ち、勇敢で、大きな約束を示す。過去数千年の間に、私たちは宇宙とその中での私たちの位置について最も驚くべき予期せぬ発見をし、考えるだけで胸躍る探求を行ってきた。それらは、人間が驚くように進化してきたこと、理解が喜びであること、知識が生存の前提条件であることを思い出させる。私たちの未来は、朝の空の塵の微粒子のように漂うこの宇宙を、私たちがどれほどよく知るかにかかっていると私は信じる。"
-    category: insight
-    keywords: [universe, scale, vast, human, understanding, eternity, small, home, planet, earth, cosmic, concerns, evolution, wonder, knowledge, survival, future, sky, science, time]
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.9
-      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
-      earliest_print_source: "Cosmos, Carl Sagan, 1980 (Introduction)"
-      notes: "This is the opening of the Introduction to Cosmos — 'Lost somewhere between immensity and eternity is our tiny planetary home' through 'a mote of dust in the morning sky.' Long, distinctive, and stably reproduced; I am confident in both the author and the placement."
-      reviewed_by_human: false
-  - id: q_0448
-    slug: null
-    text: "Present global culture is a kind of arrogant newcomer. It arrives on the planetary stage following four and a half billion years of other acts, and after looking about for a few thousand years declares itself in possession of eternal truths. But in a world that is changing as fast as ours, this is a prescription for disaster. No nation, no religion, no economic system, no body of knowledge, is likely to have all the answers for our survival. There must be many social systems that would work far better than any now in existence. In the scientific tradition, our task is to find them."
-    text_ja: "現在の地球文化は、一種の傲慢な新参者である。それは他の演目の45億年の後に惑星の舞台に到着し、数千年あたりを見回した後、永遠の真理を所有していると宣言する。だが私たちのように速く変化する世界では、これは災害の処方箋である。どんな国家も、どんな宗教も、どんな経済体制も、どんな知識体系も、私たちの生存のためのすべての答えをもちそうにない。今存在するものよりはるかにうまく働く社会体制が、多くあるに違いない。科学的伝統において、それらを見いだすことが私たちの課題である。"
-    category: insight
-    keywords: [culture, society, history, time, truth, world, change, nation, religion, knowledge, answers, survival, science, discover, work]
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.82
-      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
-      earliest_print_source: "Cosmos, Carl Sagan, 1980, ch. 13 ('Who Speaks for Earth?')"
-      notes: "I recall the 'arrogant newcomer' passage from the closing chapter of Cosmos, in Sagan's argument that no existing institution has a monopoly on answers for human survival. The 'four and a half billion years of other acts' image and the closing 'our task is to find them' match my recollection of the printed text."
-      reviewed_by_human: false
-  - id: q_0433
-    slug: null
-    text: We live on a hunk of rock and metal that circles a humdrum star that is one of 400 billion other stars that make up the Milky Way Galaxy which is one of billions of other galaxies which make up a universe which may be one of a very large number, perhaps an infinite number, of other universes. That is a perspective on human life and our culture that is well worth pondering.
-    text_ja: 私たちは、岩と金属の塊の上に生きている。それは平凡な星の周りを回り、その星は天の川銀河をなす他の4000億の星の一つであり、その銀河は宇宙をなす数十億の他の銀河の一つであり、その宇宙は、非常に多数の、おそらく無限の数の他の宇宙の一つかもしれない。それは、人間の生と私たちの文化についての、じっくり考える価値のある見方である。
-    category: insight
-    keywords:
-    - universe
-    - planet
-    - earth
-    - culture
-    - rock
-    - metal
-    - stars
-    - infinite
-    - perspective
-    - life
-    - scale
-    - vast
-    - contemplate
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.82
-      wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
-      earliest_print_source: '''Wonder and Skepticism'', Carl Sagan, Skeptical Inquirer 19(1), January/February 1995'
-      notes: I recall this passage from Sagan's 'Wonder and Skepticism' — the keynote he gave to CSICOP, published in Skeptical Inquirer in early 1995. The '400 billion other stars' figure and the closing 'well worth pondering' are characteristic of that piece. Confident in Sagan's authorship; moderately confident in this specific venue as the earliest print appearance.
-      reviewed_by_human: false
-  - id: q_0428
-    slug: null
-    text: "Science is not only compatible with spirituality; it is a profound source of spirituality. When we recognize our place in an immensity of light-years and in the passage of ages, when we grasp the intricacy, beauty, and subtlety of life, then that soaring feeling, that sense of elation and humility combined, is surely spiritual. So are our emotions in the presence of great art or music or literature, or acts of exemplary selfless courage such as those of Mohandas Gandhi or Martin Luther King, Jr. The notion that science and spirituality are somehow mutually exclusive does a disservice to both."
-    text_ja: "科学は霊性と両立するだけではない。それは霊性の深い源泉である。私たちが、光年の広大さと時代の経過における私たちの場所を認めるとき、生命の複雑さ、美しさ、繊細さを把握するとき、その高揚する感情、高揚感と謙虚さが結びついたその感覚は、確かに霊的である。偉大な芸術や音楽や文学の前にした私たちの感情もそうであり、モーハンダース・ガンディーやマーティン・ルーサー・キング・ジュニアのような、模範的な無私の勇気の行為もそうである。科学と霊性が何らかの仕方で相互に排他的だという考えは、両方に害をなす。"
-    category: spirit
-    keywords: [science, spirituality, recognize, universe, time, humility, emotions, art, music, literature, courage, gandhi, martin luther king, jr.]
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.92
-      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
-      earliest_print_source: "The Demon-Haunted World: Science as a Candle in the Dark, Carl Sagan, 1995, ch. 2 ('Science and Hope')"
-      notes: "A well-documented passage from The Demon-Haunted World. The full paragraph — including the Gandhi and King examples and the closing 'does a disservice to both' — matches the book text as I know it. This is one of the most reliably sourced Sagan quotations on science and spirituality."
-      reviewed_by_human: false
-  - id: q_0429
-    slug: null
-    text: "A book is made from a tree. It is an assemblage of flat, flexible parts (still called \"leaves\") imprinted with dark pigmented squiggles. One glance at it and you hear the voice of another person, perhaps someone dead for thousands of years. Across the millennia, the author is speaking, clearly and silently, inside your head, directly to you. Writing is perhaps the greatest of human inventions, binding together people, citizens of distant epochs, who never knew one another. Books break the shackles of time, proof that humans can work magic.\""
-    text_ja: "本は木から作られる。それは、暗い色素のくねくねした線が刻み込まれた、平らで柔軟な部分（今も「葉」と呼ばれる）の集合である。それを一目見れば、別の人の声が聞こえる。おそらく何千年も前に死んだ誰かの声である。千年紀を越えて、著者は、はっきりと、静かに、あなたの頭の内側で、直接あなたに語りかけている。書くことはおそらく人間の発明のうちで最も偉大なものであり、互いを知らなかった遠い時代の人々、市民たちを結びつける。本は時間の束縛を破る。人間が魔法を行うことができる証拠である。"
-    category: insight
-    keywords: [books, reading, tree, leaves, voice, time, person, dead, author, head, human, invention, people, magic]
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.9
-      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
-      earliest_print_source: "Cosmos, Carl Sagan, 1980, ch. 11 ('The Persistence of Memory')"
-      notes: "The 'a book is made from a tree' passage is from the Cosmos chapter on memory, writing, and libraries. Wording matches what I know of the book. Note a stray trailing double-quote character at the end of the stored text that should be cleaned before publication."
-      reviewed_by_human: false
-  - id: q_0431
-    slug: null
-    text: "The library connects us with the insight and knowledge, painfully extracted from Nature, of the greatest minds that ever were, with the best teachers, drawn from the entire planet and from all our history, to instruct us without tiring, and to inspire us to make our own contribution to the collective knowledge of the human species. I think the health of our civilization, the depth of our awareness about the underpinnings of our culture and our concern for the future can all be tested by how well we support our libraries."
-    text_ja: "図書館は私たちを、かつて存在した最も偉大な精神が自然から苦労して引き出した洞察と知識に、地球全体と私たちの全歴史から集められた最良の教師たちに結びつける。彼らは疲れることなく私たちを教え、人類の集合的知識に私たち自身の貢献をするよう私たちを鼓舞する。私たちの文明の健康、私たちの文化の基盤についての私たちの自覚の深さ、未来への私たちの関心はすべて、私たちが図書館をどれだけよく支えるかによって試すことができると思う。"
-    category: creativity
-    keywords: [library, books, learning, knowledge, nature, mind, teachers, planet, science, civilization, health, depth, awareness, culture, support]
-    context: Scientist
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.88
-      wikiquote_url: "https://en.wikiquote.org/wiki/Carl_Sagan"
-      earliest_print_source: "Cosmos, Carl Sagan, 1980, ch. 11 ('The Persistence of Memory')"
-      notes: "The library passage comes from the same Cosmos chapter as the 'a book is made from a tree' text (q_0429). The two are near neighbors in the book. Wording matches my recollection of the printed text."
-      reviewed_by_human: false
+- id: q_0424
+  slug: null
+  text: The earth is a very small stage in a vast cosmic arena. Think of the rivers of blood spilled by all those generals and emperors so that in glory and in triumph they could become the momentary masters of a fraction of a dot. Think of the endless cruelties visited by the inhabitants of one corner of the dot on scarcely distinguishable inhabitants of some other corner of the dot. How frequent their misunderstandings, how eager they are to kill one another, how fervent their hatreds. Our posturings, our imagined self-importance, the delusion that we have some privileged position in the universe, are challenged by this point of pale light. Our planet is a lonely speck in the great enveloping cosmic dark. In our obscurity -- in all this vastness -- there is no hint that help will come from elsewhere to save us from ourselves. It is up to us. It's been said that astronomy is a humbling, and I might add, a character-building experience. To my mind, there is perhaps no better demonstration of the folly of human conceits than this distant image of our tiny world. To me, it underscores our responsibility to deal more kindly and compassionately with one another and to preserve and cherish that pale blue dot, the only home we've ever known.
+  text_ja: 地球は広大な宇宙の舞台におけるごく小さな舞台である。あの将軍や皇帝たちが、栄光と勝利のうちに一点のほんの一部の一時的な支配者になれるようにと流した血の川を思ってほしい。その点のある隅の住人が、別の隅のほとんど見分けのつかない住人に加えた果てしない残虐を思ってほしい。彼らの誤解はなんと頻繁で、互いを殺すことにどれほど熱心で、憎しみはどれほど燃え盛っていることか。私たちの気取り、想像上の自己の重要性、宇宙に特権的な位置をもつという妄想は、この淡い光の点によって挑まれている。私たちの惑星は、すべてを包む宇宙の闇の中の孤独な小片である。私たちの無名さの中で――この広大さすべての中で――、私たちを私たち自身から救う助けが他所から来るという兆しはない。それは私たち次第である。天文学は謙虚にさせる、そして付け加えれば人格を形づくる経験だと言われてきた。私の考えでは、私たちの小さな世界のこの遠い像ほど、人間の思い上がりの愚かさを示すものはおそらくない。私にとってそれは、互いにより優しく、より思いやりをもって接し、あの淡い青い点――私たちが知る唯一の家――を保ち慈しむ責任を際立たせる。
+  category: insight
+  keywords:
+  - astronomy
+  - science
+  - humanity
+  - war
+  - violence
+  - cosmic
+  - blood
+  - misunderstanding
+  - kill
+  - death
+  - hatred
+  - universe
+  - darkness
+  - conceit
+  - human
+  - world
+  - small
+  - responsibility
+  - kindness
+  - compassion
+  - relationship
+  - home
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: 'Pale Blue Dot: A Vision of the Human Future in Space, Carl Sagan, Random House, 1994, chapter 1'
+    notes: 'Genuine — the central portion of the ''Pale Blue Dot'' reflection on the 1990 Voyager 1 photograph, from the opening chapter of the 1994 book, and later widely circulated as a recorded reading. This excerpt begins mid-passage; the full text opens ''Look again at that dot. That''s here. That''s home. That''s us.'' Two mechanical notes for the corpus: the double hyphens should be em dashes, and given the length this is arguably a passage rather than a quote — consider whether it wants an excerpt marker.'
+    reviewed_by_human: false
+- id: q_0434
+  slug: null
+  text: The size and age of the Cosmos are beyond ordinary human understanding. Lost somewhere between immensity and eternity is our tiny planetary home. In a cosmic perspective, most human concerns seem insignificant, even petty. And yet our species is young and curious and brave and shows much promise. In the last few millennia we have made the most astonishing and unexpected discoveries about the Cosmos and our place within it, explorations that are exhilarating to consider. They remind us that humans have evolved to wonder, that understanding is a joy, that knowledge is prerequisite to survival. I believe our future depends on how well we know this Cosmos in which we float like a mote of dust in the morning sky.
+  text_ja: 宇宙（Cosmos）の大きさと年齢は、通常の人間の理解を超えている。広大さと永遠の間のどこかに失われて、私たちの小さな惑星の家がある。宇宙的な視点では、人間の関心のほとんどは取るに足らず、卑小にさえ見える。それでも私たちの種は若く、好奇心に満ち、勇敢で、大きな約束を示す。過去数千年の間に、私たちは宇宙とその中での私たちの位置について最も驚くべき予期せぬ発見をし、考えるだけで胸躍る探求を行ってきた。それらは、人間が驚くように進化してきたこと、理解が喜びであること、知識が生存の前提条件であることを思い出させる。私たちの未来は、朝の空の塵の微粒子のように漂うこの宇宙を、私たちがどれほどよく知るかにかかっていると私は信じる。
+  category: insight
+  keywords:
+  - universe
+  - scale
+  - vast
+  - human
+  - understanding
+  - eternity
+  - small
+  - home
+  - planet
+  - earth
+  - cosmic
+  - concerns
+  - evolution
+  - wonder
+  - knowledge
+  - survival
+  - future
+  - sky
+  - science
+  - time
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Cosmos, Carl Sagan, 1980 (Introduction)
+    notes: This is the opening of the Introduction to Cosmos — 'Lost somewhere between immensity and eternity is our tiny planetary home' through 'a mote of dust in the morning sky.' Long, distinctive, and stably reproduced; I am confident in both the author and the placement.
+    reviewed_by_human: false
+- id: q_0448
+  slug: null
+  text: Present global culture is a kind of arrogant newcomer. It arrives on the planetary stage following four and a half billion years of other acts, and after looking about for a few thousand years declares itself in possession of eternal truths. But in a world that is changing as fast as ours, this is a prescription for disaster. No nation, no religion, no economic system, no body of knowledge, is likely to have all the answers for our survival. There must be many social systems that would work far better than any now in existence. In the scientific tradition, our task is to find them.
+  text_ja: 現在の地球文化は、一種の傲慢な新参者である。それは他の演目の45億年の後に惑星の舞台に到着し、数千年あたりを見回した後、永遠の真理を所有していると宣言する。だが私たちのように速く変化する世界では、これは災害の処方箋である。どんな国家も、どんな宗教も、どんな経済体制も、どんな知識体系も、私たちの生存のためのすべての答えをもちそうにない。今存在するものよりはるかにうまく働く社会体制が、多くあるに違いない。科学的伝統において、それらを見いだすことが私たちの課題である。
+  category: insight
+  keywords:
+  - culture
+  - society
+  - history
+  - time
+  - truth
+  - world
+  - change
+  - nation
+  - religion
+  - knowledge
+  - answers
+  - survival
+  - science
+  - discover
+  - work
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.82
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Cosmos, Carl Sagan, 1980, ch. 13 ('Who Speaks for Earth?')
+    notes: I recall the 'arrogant newcomer' passage from the closing chapter of Cosmos, in Sagan's argument that no existing institution has a monopoly on answers for human survival. The 'four and a half billion years of other acts' image and the closing 'our task is to find them' match my recollection of the printed text.
+    reviewed_by_human: false
+- id: q_0433
+  slug: null
+  text: We live on a hunk of rock and metal that circles a humdrum star that is one of 400 billion other stars that make up the Milky Way Galaxy which is one of billions of other galaxies which make up a universe which may be one of a very large number, perhaps an infinite number, of other universes. That is a perspective on human life and our culture that is well worth pondering.
+  text_ja: 私たちは、岩と金属の塊の上に生きている。それは平凡な星の周りを回り、その星は天の川銀河をなす他の4000億の星の一つであり、その銀河は宇宙をなす数十億の他の銀河の一つであり、その宇宙は、非常に多数の、おそらく無限の数の他の宇宙の一つかもしれない。それは、人間の生と私たちの文化についての、じっくり考える価値のある見方である。
+  category: insight
+  keywords:
+  - universe
+  - planet
+  - earth
+  - culture
+  - rock
+  - metal
+  - stars
+  - infinite
+  - perspective
+  - life
+  - scale
+  - vast
+  - contemplate
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.82
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: '''Wonder and Skepticism'', Carl Sagan, Skeptical Inquirer 19(1), January/February 1995'
+    notes: I recall this passage from Sagan's 'Wonder and Skepticism' — the keynote he gave to CSICOP, published in Skeptical Inquirer in early 1995. The '400 billion other stars' figure and the closing 'well worth pondering' are characteristic of that piece. Confident in Sagan's authorship; moderately confident in this specific venue as the earliest print appearance.
+    reviewed_by_human: false
+- id: q_0428
+  slug: null
+  text: Science is not only compatible with spirituality; it is a profound source of spirituality. When we recognize our place in an immensity of light-years and in the passage of ages, when we grasp the intricacy, beauty, and subtlety of life, then that soaring feeling, that sense of elation and humility combined, is surely spiritual. So are our emotions in the presence of great art or music or literature, or acts of exemplary selfless courage such as those of Mohandas Gandhi or Martin Luther King, Jr. The notion that science and spirituality are somehow mutually exclusive does a disservice to both.
+  text_ja: 科学は霊性と両立するだけではない。それは霊性の深い源泉である。私たちが、光年の広大さと時代の経過における私たちの場所を認めるとき、生命の複雑さ、美しさ、繊細さを把握するとき、その高揚する感情、高揚感と謙虚さが結びついたその感覚は、確かに霊的である。偉大な芸術や音楽や文学の前にした私たちの感情もそうであり、モーハンダース・ガンディーやマーティン・ルーサー・キング・ジュニアのような、模範的な無私の勇気の行為もそうである。科学と霊性が何らかの仕方で相互に排他的だという考えは、両方に害をなす。
+  category: spirit
+  keywords:
+  - science
+  - spirituality
+  - recognize
+  - universe
+  - time
+  - humility
+  - emotions
+  - art
+  - music
+  - literature
+  - courage
+  - gandhi
+  - martin luther king
+  - jr.
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.92
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: 'The Demon-Haunted World: Science as a Candle in the Dark, Carl Sagan, 1995, ch. 2 (''Science and Hope'')'
+    notes: A well-documented passage from The Demon-Haunted World. The full paragraph — including the Gandhi and King examples and the closing 'does a disservice to both' — matches the book text as I know it. This is one of the most reliably sourced Sagan quotations on science and spirituality.
+    reviewed_by_human: false
+- id: q_0429
+  slug: null
+  text: A book is made from a tree. It is an assemblage of flat, flexible parts (still called "leaves") imprinted with dark pigmented squiggles. One glance at it and you hear the voice of another person, perhaps someone dead for thousands of years. Across the millennia, the author is speaking, clearly and silently, inside your head, directly to you. Writing is perhaps the greatest of human inventions, binding together people, citizens of distant epochs, who never knew one another. Books break the shackles of time, proof that humans can work magic."
+  text_ja: 本は木から作られる。それは、暗い色素のくねくねした線が刻み込まれた、平らで柔軟な部分（今も「葉」と呼ばれる）の集合である。それを一目見れば、別の人の声が聞こえる。おそらく何千年も前に死んだ誰かの声である。千年紀を越えて、著者は、はっきりと、静かに、あなたの頭の内側で、直接あなたに語りかけている。書くことはおそらく人間の発明のうちで最も偉大なものであり、互いを知らなかった遠い時代の人々、市民たちを結びつける。本は時間の束縛を破る。人間が魔法を行うことができる証拠である。
+  category: insight
+  keywords:
+  - books
+  - reading
+  - tree
+  - leaves
+  - voice
+  - time
+  - person
+  - dead
+  - author
+  - head
+  - human
+  - invention
+  - people
+  - magic
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Cosmos, Carl Sagan, 1980, ch. 11 ('The Persistence of Memory')
+    notes: The 'a book is made from a tree' passage is from the Cosmos chapter on memory, writing, and libraries. Wording matches what I know of the book. Note a stray trailing double-quote character at the end of the stored text that should be cleaned before publication.
+    reviewed_by_human: false
+- id: q_0431
+  slug: null
+  text: The library connects us with the insight and knowledge, painfully extracted from Nature, of the greatest minds that ever were, with the best teachers, drawn from the entire planet and from all our history, to instruct us without tiring, and to inspire us to make our own contribution to the collective knowledge of the human species. I think the health of our civilization, the depth of our awareness about the underpinnings of our culture and our concern for the future can all be tested by how well we support our libraries.
+  text_ja: 図書館は私たちを、かつて存在した最も偉大な精神が自然から苦労して引き出した洞察と知識に、地球全体と私たちの全歴史から集められた最良の教師たちに結びつける。彼らは疲れることなく私たちを教え、人類の集合的知識に私たち自身の貢献をするよう私たちを鼓舞する。私たちの文明の健康、私たちの文化の基盤についての私たちの自覚の深さ、未来への私たちの関心はすべて、私たちが図書館をどれだけよく支えるかによって試すことができると思う。
+  category: creativity
+  keywords:
+  - library
+  - books
+  - learning
+  - knowledge
+  - nature
+  - mind
+  - teachers
+  - planet
+  - science
+  - civilization
+  - health
+  - depth
+  - awareness
+  - culture
+  - support
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.88
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Cosmos, Carl Sagan, 1980, ch. 11 ('The Persistence of Memory')
+    notes: The library passage comes from the same Cosmos chapter as the 'a book is made from a tree' text (q_0429). The two are near neighbors in the book. Wording matches my recollection of the printed text.
+    reviewed_by_human: false
+- id: q_0443
+  slug: null
+  text: Widespread intellectual and moral docility may be convenient for leaders in the short term, but it is suicidal for nations in the long term. One of the criteria for national leadership should therefore be a talent for understanding, encouraging, and making constructive use of vigorous criticism.
+  text_ja: 広範な知的・道徳的な従順さは、短期的には指導者にとって都合がよいかもしれないが、長期的には国家にとって自殺的である。ゆえに、国の指導力の基準の一つは、活発な批判を理解し、奨励し、建設的に用いる才能であるべきである。
+  category: insight
+  keywords:
+  - nations
+  - politics
+  - intellect
+  - morality
+  - leaders
+  - death
+  - leadership
+  - talent
+  - understanding
+  - criticism
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.8
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: 'The Demon-Haunted World: Science as a Candle in the Dark, Carl Sagan, 1995 (chapter on patriotism and dissent, ''Real Patriots Ask Questions'')'
+    notes: I recall this passage from the late chapters of The Demon-Haunted World, where Sagan argues that a democracy needs citizens trained in skeptical inquiry and that dissent is a national asset. Confident in the book; the chapter title is my best recollection and is offered with that caveat.
+    reviewed_by_human: false
 connections:
-  - "概念大全候補：宇宙、地球、責任、思いやり、謙虚さ"
-  - "気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家"
-  - "哲学大全候補：カール・セーガン"
-  - "概念大全候補：宇宙、好奇心、知識、生存、文化、永遠の真理、科学"
-  - "気づき大全候補：傲慢な新参者、朝の空の塵の微粒子、宇宙的視点"
-  - "哲学大全候補：カール・セーガン"
-  - "概念大全候補：宇宙、銀河、地球、文化、視点"
-  - "気づき大全候補：岩と金属の塊、平凡な星"
-  - "哲学大全候補：カール・セーガン"
-  - "概念大全候補：科学、霊性、謙虚さ、本、書くこと、時間"
-  - "気づき大全候補：本は木から作られる、時間の束縛を破る、科学と霊性"
-  - "哲学大全候補：カール・セーガン、モーハンダース・ガンディー、マーティン・ルーサー・キング・ジュニア"
-  - "概念大全候補：図書館、知識、文明、文化、集合的知識"
-  - "気づき大全候補：図書館の支え方で文明の健康を試す、最良の教師たち"
-  - "哲学大全候補：カール・セーガン"
+- 概念大全候補：宇宙、地球、責任、思いやり、謙虚さ
+- 気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家
+- 哲学大全候補：カール・セーガン
+- 概念大全候補：宇宙、好奇心、知識、生存、文化、永遠の真理、科学
+- 気づき大全候補：傲慢な新参者、朝の空の塵の微粒子、宇宙的視点
+- 哲学大全候補：カール・セーガン
+- 概念大全候補：宇宙、銀河、地球、文化、視点
+- 気づき大全候補：岩と金属の塊、平凡な星
+- 哲学大全候補：カール・セーガン
+- 概念大全候補：科学、霊性、謙虚さ、本、書くこと、時間
+- 気づき大全候補：本は木から作られる、時間の束縛を破る、科学と霊性
+- 哲学大全候補：カール・セーガン、モーハンダース・ガンディー、マーティン・ルーサー・キング・ジュニア
+- 概念大全候補：図書館、知識、文明、文化、集合的知識
+- 気づき大全候補：図書館の支え方で文明の健康を試す、最良の教師たち
+- 哲学大全候補：カール・セーガン
+- 概念大全候補：批判、指導力、従順さ、国家、民主主義、道徳
+- 気づき大全候補：従順さの長期的代償、批判を用いる才能
+- 哲学大全候補：カール・セーガン
