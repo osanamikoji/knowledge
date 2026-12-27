@@ -1,0 +1,34 @@
+# 元の所在: osanamikoji/knowledge quotes/mark-twain.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: ナミナミ
+author: Mark Twain
+author_normalized_key: mark-twain
+tradition: null
+era: null
+gender: M
+quotes:
+- id: q_0989
+  slug: null
+  text: Grief can take care of itself, but to get the full value of joy you must have somebody to divide it with.
+  text_ja: 悲しみは自分で自分の面倒を見ることができるが、喜びの全価値を得るには、それを分け合う相手が必要である。
+  category: relationships
+  keywords:
+  - grief
+  - joy
+  - share
+  - give
+  context: null
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Mark_Twain
+    earliest_print_source: Following the Equator, Mark Twain, 1897 (epigraph from Pudd'nhead Wilson's New Calendar)
+    notes: Genuine Twain, one of the Pudd'nhead Wilson's New Calendar chapter epigraphs in Following the Equator. Twain's wording is 'the full value of a joy'; the corpus reads 'of joy'. Correct author, published in his lifetime.
+    reviewed_by_human: false
+connections:
+- 概念大全候補（q_0989）：悲しみ、喜び、分かち合い
+- 気づき大全候補（q_0989）：喜びは分け合う相手が要る
+- 哲学大全候補（q_0989）：マーク・トウェイン
