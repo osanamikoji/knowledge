@@ -1,30 +1,63 @@
 # 元の所在: osanamikoji/knowledge quotes/steve-jobs.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: ナミナミ
+# 訳者: ナミナミ／チョチョ（q_0125追加分）
 author: Steve Jobs
 author_normalized_key: steve-jobs
 tradition: null
 era: null
 gender: M
 quotes:
-  - id: q_0126
-    slug: null
-    text: "Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work. And the only way to do great work is to love what you do. If you haven’t found it yet, keep looking. Don’t settle. As with all matters of the heart, you’ll know when you find it. And, like any great relationship, it just gets better and better as the years roll on. So keep looking until you find it. Don’t settle."
-    text_ja: "あなたの仕事は人生の大きな部分を占めることになる。そして本当に満足する唯一の方法は、自分が偉大な仕事だと信じることをすることである。そして偉大な仕事をする唯一の方法は、自分のすることを愛することである。まだ見つけていないなら、探し続けなさい。妥協してはいけない。心に関わるすべての事柄と同じく、見つけたときには分かる。そして、あらゆる偉大な関係と同じく、それは年月と共によくなる一方である。だから見つけるまで探し続けなさい。妥協してはいけない。"
-    category: business
-    keywords: [work, love, passion, search]
-    context: null
-    favorite: true
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.97
-      wikiquote_url: "https://en.wikiquote.org/wiki/Steve_Jobs"
-      earliest_print_source: "Stanford University Commencement Address, Steve Jobs, 12 June 2005"
-      notes: "Verbatim from the third story ('about death' — actually this passage closes the second story, on love and loss) of the Stanford commencement address. Full text is published by Stanford and the video is a matter of record. Attribution and wording both solid."
-      reviewed_by_human: false
+- id: q_0126
+  slug: null
+  text: Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work. And the only way to do great work is to love what you do. If you haven’t found it yet, keep looking. Don’t settle. As with all matters of the heart, you’ll know when you find it. And, like any great relationship, it just gets better and better as the years roll on. So keep looking until you find it. Don’t settle.
+  text_ja: あなたの仕事は人生の大きな部分を占めることになる。そして本当に満足する唯一の方法は、自分が偉大な仕事だと信じることをすることである。そして偉大な仕事をする唯一の方法は、自分のすることを愛することである。まだ見つけていないなら、探し続けなさい。妥協してはいけない。心に関わるすべての事柄と同じく、見つけたときには分かる。そして、あらゆる偉大な関係と同じく、それは年月と共によくなる一方である。だから見つけるまで探し続けなさい。妥協してはいけない。
+  category: business
+  keywords:
+  - work
+  - love
+  - passion
+  - search
+  context: null
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.97
+    wikiquote_url: https://en.wikiquote.org/wiki/Steve_Jobs
+    earliest_print_source: Stanford University Commencement Address, Steve Jobs, 12 June 2005
+    notes: Verbatim from the third story ('about death' — actually this passage closes the second story, on love and loss) of the Stanford commencement address. Full text is published by Stanford and the video is a matter of record. Attribution and wording both solid.
+    reviewed_by_human: false
+- id: q_0125
+  slug: null
+  text: People think focus means saying yes to the thing you’ve got to focus on. But that’s not what it means at all. It means saying no to the hundred other good ideas that there are. You have to pick carefully.
+  text_ja: 人々は、集中とは、集中しなければならないことに「はい」と言うことだと思う。しかしそれはまったく意味が違う。それは、存在する他の百の良い考えに「いいえ」と言うことを意味する。注意深く選ばなければならない。
+  category: business
+  keywords:
+  - focus
+  - planning
+  - 'yes'
+  - 'no'
+  - work
+  - action
+  - good
+  - ideas
+  - choice
+  context: null
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Steve_Jobs
+    earliest_print_source: Apple Worldwide Developers Conference closing Q&A, Steve Jobs, May 1997
+    notes: From the well-known WWDC 1997 fireside/Q&A session Jobs held shortly after returning to Apple — the same session that produced the 'start with the customer experience and work backwards to the technology' answer. The passage is widely reproduced from the recording and is also quoted in Isaacson's biography. I am confident in the venue and year; the exact date within the conference I have not verified.
+    reviewed_by_human: false
 connections:
-  - "概念大全候補：仕事、愛、情熱、探求、妥協"
-  - "気づき大全候補：見つけるまで探し続ける、心に関わる事柄"
-  - "哲学大全候補：スティーブ・ジョブズ"
+- 概念大全候補：仕事、愛、情熱、探求、妥協
+- 気づき大全候補：見つけるまで探し続ける、心に関わる事柄
+- 哲学大全候補：スティーブ・ジョブズ
+- 概念大全候補：集中、選択、仕事、良い考え、拒否
+- 気づき大全候補：百の良い考えにいいえと言うこと
+- 哲学大全候補：スティーブ・ジョブズ
