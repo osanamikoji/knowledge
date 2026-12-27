@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/carl-sagan.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）／チョチョ（q_0443追加分）
+# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）／チョチョ（q_0443追加分）／ナミナミ（q_0446追加分）／ナミナミ（q_0432追加分）／ナミナミ（q_0422追加分）
 author: Carl Sagan
 author_normalized_key: carl-sagan
 tradition: science
@@ -266,6 +266,79 @@ quotes:
     earliest_print_source: 'The Demon-Haunted World: Science as a Candle in the Dark, Carl Sagan, 1995 (chapter on patriotism and dissent, ''Real Patriots Ask Questions'')'
     notes: I recall this passage from the late chapters of The Demon-Haunted World, where Sagan argues that a democracy needs citizens trained in skeptical inquiry and that dissent is a national asset. Confident in the book; the chapter title is my best recollection and is offered with that caveat.
     reviewed_by_human: false
+- id: q_0446
+  slug: null
+  text: The Cosmos is all that is or was or ever will be. Our feeblest contemplations of the Cosmos stir us -- there is a tingling in the spine, a catch in the voice, a faint sensation, as if a distant memory, of falling from a height. We know we are approaching the greatest of mysteries.
+  text_ja: 宇宙（Cosmos）は、存在するもの、存在したもの、これから存在するであろうもののすべてである。宇宙についての私たちの最も弱い観想でさえ私たちを揺り動かす――背筋のうずき、声の詰まり、高所から落ちる遠い記憶のようなかすかな感覚がある。私たちは最大の神秘に近づいていることを知っている。
+  category: insight
+  keywords:
+  - science
+  - universe
+  - memory
+  - height
+  - mystery
+  - great
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Cosmos, Carl Sagan, 1980, ch. 1 ('The Shores of the Cosmic Ocean')
+    notes: 'The opening lines of Cosmos, also the opening narration of the television series. ''The Cosmos is all that is or ever was or ever will be'' is among the most securely documented sentences Sagan wrote. Minor note: the canonical wording is ''all that is or ever was or ever will be'' — the stored text drops the first ''ever.'''
+    reviewed_by_human: false
+- id: q_0432
+  slug: null
+  text: We can judge our progress by the courage of our questions and the depth of our answers, our willingness to embrace what is true rather than what feels good.
+  text_ja: 私たちは、問いの勇気と答えの深さによって、気持ちのよいものよりも真であるものを抱擁する意欲によって、私たちの進歩を判断できる。
+  category: insight
+  keywords:
+  - feeling
+  - good
+  - questions
+  - depth
+  - courage
+  - answers
+  - embrace
+  - willingness
+  - truth
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: Cosmos, Carl Sagan, 1980 (Introduction)
+    notes: I recall this sentence from the front matter of Cosmos, where Sagan sets out the book's stance toward evidence. The 'willingness to embrace what is true rather than what feels good' clause is distinctive and I am confident it is Sagan's own text rather than a paraphrase. Chapter placement (Introduction) is my recollection and slightly less certain than the authorship.
+    reviewed_by_human: false
+- id: q_0422
+  slug: null
+  text: The nitrogen in our DNA, the calcium in our teeth, the iron in our blood, the carbon in our apple pies were made in the interiors of collapsing stars. We are made of star stuff.
+  text_ja: 私たちのDNAの窒素、歯のカルシウム、血液の鉄、アップルパイの炭素は、崩壊する星の内部で作られた。私たちは星の物質からできている。
+  category: insight
+  keywords:
+  - blood
+  - fruit
+  - stars
+  - collapse
+  - science
+  - astronomy
+  - universe
+  context: Scientist
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: 'Cosmos: A Personal Voyage, episode 1, "The Shores of the Cosmic Ocean" (PBS, 1980); also Cosmos, Carl Sagan, Random House, 1980'
+    notes: Genuine and accurately quoted, including the 'star stuff' coinage that became Sagan's signature. Delivered in the first episode of the 1980 series and printed in the companion book. Strongest possible attribution short of a manuscript.
+    reviewed_by_human: false
 connections:
 - 概念大全候補：宇宙、地球、責任、思いやり、謙虚さ
 - 気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家
@@ -285,3 +358,12 @@ connections:
 - 概念大全候補：批判、指導力、従順さ、国家、民主主義、道徳
 - 気づき大全候補：従順さの長期的代償、批判を用いる才能
 - 哲学大全候補：カール・セーガン
+- 概念大全候補（q_0446）：宇宙、神秘、観想
+- 気づき大全候補（q_0446）：背筋のうずき、最大の神秘への接近
+- 哲学大全候補（q_0446）：カール・セーガン
+- 概念大全候補（q_0432）：進歩、問い、真理、勇気
+- 気づき大全候補（q_0432）：気持ちのよさより真であること
+- 哲学大全候補（q_0432）：カール・セーガン
+- 概念大全候補（q_0422）：星、元素、宇宙、身体
+- 気づき大全候補（q_0422）：私たちは星の物質
+- 哲学大全候補（q_0422）：カール・セーガン

@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/steve-jobs.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: ナミナミ／チョチョ（q_0125追加分）／コジコジ（q_0019追加分）
+# 訳者: ナミナミ／チョチョ（q_0125追加分）／コジコジ（q_0019追加分）／ナミナミ（q_0123追加分）
 author: Steve Jobs
 author_normalized_key: steve-jobs
 tradition: null
@@ -73,6 +73,23 @@ quotes:
     earliest_print_source: Commencement Address, Stanford University, Steve Jobs, 12 June 2005
     notes: 'Confirms the pre-flag: genuine, from the third story ("death") of the 2005 Stanford commencement address. Wording matches the published transcript with two small copy issues to fix before use: "the noise of other''s opinions" should be "others'' opinions," and the dash in "dogma - which is" should be an em dash. Otherwise verbatim.'
     reviewed_by_human: false
+- id: q_0123
+  slug: null
+  text: Design is not just what it looks like and feels like. Design is how it works.
+  text_ja: デザインは、見た目や感触だけではない。デザインは、それがどう働くかである。
+  category: design
+  keywords: []
+  context: null
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Steve_Jobs
+    earliest_print_source: '''The Guts of a New Machine'', Rob Walker, The New York Times Magazine, 30 November 2003'
+    notes: Jobs said this to Rob Walker in the New York Times Magazine piece on the iPod. The fuller passage runs 'Most people make the mistake of thinking design is what it looks like... That's not what we think design is. It's not just what it looks like and feels like. Design is how it works.' The condensed form quoted here is faithful to the sense and is the version that entered general circulation.
+    reviewed_by_human: false
 connections:
 - 概念大全候補：仕事、愛、情熱、探求、妥協
 - 気づき大全候補：見つけるまで探し続ける、心に関わる事柄
@@ -83,3 +100,6 @@ connections:
 - 概念大全候補：時間、ドグマ、内なる声、直観、勇気
 - 気づき大全候補：他人の人生を生きない、心と直観は知っている
 - 哲学大全候補：スティーブ・ジョブズ
+- 概念大全候補（q_0123）：デザイン、機能、見た目
+- 気づき大全候補（q_0123）：どう働くかがデザイン
+- 哲学大全候補（q_0123）：スティーブ・ジョブズ

@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/martin-luther-king-jr.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ（既存分）／ナミナミ（q_0177追加分）／チョチョ（q_0152追加分）
+# 訳者: コジコジ（既存分）／ナミナミ（q_0177追加分）／チョチョ（q_0152追加分）／ナミナミ（q_0156追加分）
 author: Martin Luther King Jr.
 author_normalized_key: martin-luther-king-jr
 tradition: null
@@ -92,6 +92,27 @@ quotes:
     earliest_print_source: Letter from Birmingham Jail, Martin Luther King, Jr., 16 April 1963
     notes: Verbatim from the 'Letter from Birmingham Jail' (16 April 1963), early in the letter where King answers the clergymen's charge that he is an outside agitator. The full run - 'cognizant of the interrelatedness... inescapable network of mutuality, tied in a single garment of destiny' - matches the published text. As solid a provenance as this corpus will contain.
     reviewed_by_human: false
+- id: q_0156
+  slug: null
+  text: … only when it is dark enough, can you see the stars.
+  text_ja: ……十分に暗くなってはじめて、星を見ることができる。
+  category: insight
+  keywords:
+  - darkness
+  - stars
+  - light
+  - vision
+  context: Christian
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.88
+    wikiquote_url: https://en.wikiquote.org/wiki/Martin_Luther_King,_Jr.
+    earliest_print_source: '''I''ve Been to the Mountaintop'', Mason Temple, Memphis, 3 April 1968'
+    notes: 'King said this in his final speech, ''I''ve Been to the Mountaintop,'' the night before his assassination: ''Only when it is dark enough can you see the stars.'' Worth noting for the corpus that King was invoking an older aphorism, commonly credited to the historian Charles A. Beard and sometimes loosely to Emerson; King is the popularizer rather than the originator of the thought, but the utterance attributed to him is genuine.'
+    reviewed_by_human: false
 connections:
 - 概念大全候補：愛、憎しみ、暴力、非暴力、奉仕、恵み、偉大さ
 - 気づき大全候補：闇と光、悪の連鎖反応、奉仕による偉大さ
@@ -102,3 +123,6 @@ connections:
 - 概念大全候補：正義、不正、相互性、運命、共同体
 - 気づき大全候補：どこかでの不正はどこでも正義への脅威、運命という一枚の衣服
 - 哲学大全候補：マーティン・ルーサー・キング・ジュニア
+- 概念大全候補（q_0156）：闇、星、希望
+- 気づき大全候補（q_0156）：暗くなって見える星
+- 哲学大全候補（q_0156）：マーティン・ルーサー・キング・ジュニア
