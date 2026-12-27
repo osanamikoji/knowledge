@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/rainer-maria-rilke.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: チョチョ
+# 訳者: チョチョ／ナミナミ（q_1159追加分）
 author: Rainer Maria Rilke
 author_normalized_key: rainer-maria-rilke
 tradition: null
@@ -51,6 +51,23 @@ quotes:
     earliest_print_source: Letters to a Young Poet (Briefe an einen jungen Dichter), Rainer Maria Rilke, letter of 23 April 1903; published 1929, M. D. Herter Norton translation 1934
     notes: From Letters to a Young Poet — the letter containing the 'ripening like a tree' passage, in which Rilke advises Kappus to grow quietly and seriously and warns against looking outward for answers. The English here is the Norton translation, whose slightly archaic syntax ('I do only want to advise you') matches. Confident in the work and the correspondence; letter number given from memory as the third.
     reviewed_by_human: false
+- id: q_1159
+  slug: null
+  text: "If your everyday life seems poor, don't blame it; blame yourself; admit to yourself that you are not enough of a poet to call forth its riches; because for the creator there is no poverty and no indifferent place."
+  text_ja: "あなたの日常生活が貧しく見えるなら、それを責めてはいけない。自分を責めなさい。その富を呼び出すほど十分な詩人ではないことを自分に認めなさい。創造者にとって貧困はなく、無関心な場所もないからである。"
+  category: insight
+  keywords: [wealth]
+  context: "Author, German"
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: null
+    earliest_print_source: "Letters to a Young Poet (Briefe an einen jungen Dichter), Rainer Maria Rilke, first letter, Paris, 17 February 1903; published 1929"
+    notes: "From the opening letter to Franz Xaver Kappus, immediately following the 'go into yourself' advice: if everyday life seems poor, the fault lies with the poet's insufficiency, not the life. One of the most securely sourced passages in the Rilke corpus."
+    reviewed_by_human: false
 connections:
 - 概念大全候補（q_1161）：問い、答え、忍耐、時間、未来
 - 気づき大全候補（q_1161）：今、問いを生きる、答えの中へ生き進む
@@ -59,3 +76,6 @@ connections:
 - 気づき大全候補（q_1158）：静かに真剣に成長し続ける、外に答えを求めない
 - 哲学大全候補（q_1158）：ライナー・マリア・リルケ、『若き詩人への手紙』
 - 注記：q_1161 の原文「every thing」は二語のまま保持した。
+- 概念大全候補：日常生活、詩人、創造、富、貧困
+- 気づき大全候補：日常が貧しいなら自分を責めよ、無関心な場所はない
+- 哲学大全候補：ライナー・マリア・リルケ、若き詩人への手紙

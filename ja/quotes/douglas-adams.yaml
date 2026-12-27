@@ -1,0 +1,30 @@
+# 元の所在: osanamikoji/knowledge quotes/douglas-adams.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: ナミナミ
+author: Douglas Adams
+author_normalized_key: douglas-adams
+tradition: null
+era: null
+gender: M
+quotes:
+  - id: q_0543
+    slug: null
+    text: "Man has always assumed that he was more intelligent than dolphins because he had achieved so much - the wheel, New York, wars and so on - while all the dolphins had ever done was muck about in the water having a good time. But conversely, the dolphins had always believed that they were far more intelligent than man – for precisely the same reason."
+    text_ja: "人間は常に、自分がイルカより知能が高いと想定してきた。車輪、ニューヨーク、戦争など、多くのことを成し遂げたからである。一方イルカがしてきたことはすべて、水の中で楽しく過ごすことだけだった。だが逆に、イルカは常に、自分たちが人間よりはるかに知能が高いと信じてきた――まさに同じ理由で。"
+    category: humor
+    keywords: [people, dolphins, intelligence, war, water, enjoyment, belief]
+    context: Author
+    favorite: false
+    source_work: null
+    source_section: null
+    provenance:
+      status: verified
+      confidence: 0.95
+      wikiquote_url: "https://en.wikiquote.org/wiki/Douglas_Adams"
+      earliest_print_source: "The Hitchhiker's Guide to the Galaxy, Douglas Adams, 1979, ch. 23"
+      notes: "The dolphin passage from the Hitchhiker's Guide novel (1979), also present in the radio series material. Text matches the published wording closely. Attribution certain."
+      reviewed_by_human: false
+connections:
+  - "概念大全候補：知能、人間、イルカ、戦争、楽しみ、視点"
+  - "気づき大全候補：まさに同じ理由でイルカもそう信じている"
+  - "哲学大全候補：ダグラス・アダムス、銀河ヒッチハイク・ガイド"
