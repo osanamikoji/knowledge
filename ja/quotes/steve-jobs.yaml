@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/steve-jobs.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: ナミナミ／チョチョ（q_0125追加分）
+# 訳者: ナミナミ／チョチョ（q_0125追加分）／コジコジ（q_0019追加分）
 author: Steve Jobs
 author_normalized_key: steve-jobs
 tradition: null
@@ -54,10 +54,32 @@ quotes:
     earliest_print_source: Apple Worldwide Developers Conference closing Q&A, Steve Jobs, May 1997
     notes: From the well-known WWDC 1997 fireside/Q&A session Jobs held shortly after returning to Apple — the same session that produced the 'start with the customer experience and work backwards to the technology' answer. The passage is widely reproduced from the recording and is also quoted in Isaacson's biography. I am confident in the venue and year; the exact date within the conference I have not verified.
     reviewed_by_human: false
+- id: q_0019
+  slug: null
+  text: Your time is limited, so don't waste it living someone else's life. Don't be trapped by dogma - which is living with the results of other people's thinking. Don't let the noise of other's opinions drown out your own inner voice. And most important, have the courage to follow your heart and intuition. They somehow already know what you truly want to become. Everything else is secondary.
+  text_ja: あなたの時間は限られている。だから他人の人生を生きて無駄にしてはいけない。ドグマに囚われてはいけない――それは他人の思考の結果を生きることである。他人の意見の騒音に、自分の内なる声をかき消させてはいけない。そして最も重要なのは、自分の心と直観に従う勇気をもつことである。それらはどういうわけか、あなたが本当は何になりたいかをすでに知っている。他のすべては二の次である。
+  category: creativity
+  keywords:
+  - motivation
+  - purpose
+  context: Tech, Entrepreneur, Business
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Steve_Jobs
+    earliest_print_source: Commencement Address, Stanford University, Steve Jobs, 12 June 2005
+    notes: 'Confirms the pre-flag: genuine, from the third story ("death") of the 2005 Stanford commencement address. Wording matches the published transcript with two small copy issues to fix before use: "the noise of other''s opinions" should be "others'' opinions," and the dash in "dogma - which is" should be an em dash. Otherwise verbatim.'
+    reviewed_by_human: false
 connections:
 - 概念大全候補：仕事、愛、情熱、探求、妥協
 - 気づき大全候補：見つけるまで探し続ける、心に関わる事柄
 - 哲学大全候補：スティーブ・ジョブズ
 - 概念大全候補：集中、選択、仕事、良い考え、拒否
 - 気づき大全候補：百の良い考えにいいえと言うこと
+- 哲学大全候補：スティーブ・ジョブズ
+- 概念大全候補：時間、ドグマ、内なる声、直観、勇気
+- 気づき大全候補：他人の人生を生きない、心と直観は知っている
 - 哲学大全候補：スティーブ・ジョブズ
