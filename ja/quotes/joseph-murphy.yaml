@@ -1,0 +1,37 @@
+# 元の所在: osanamikoji/knowledge quotes/joseph-murphy.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: チョチョ
+author: Joseph Murphy
+author_normalized_key: joseph-murphy
+tradition: null
+era: null
+gender: M
+quotes:
+- id: q_0855
+  slug: null
+  text: Infinite riches are all around you if you will open your mental eyes and behold the treasure house of infinity within you. There is a gold mine within you from which you can extract everything you need to live life gloriously, joyously, and abundantly.
+  text_ja: 心の目を開き、あなたの中にある無限の宝物庫を見れば、無限の富があなたの周り中にある。あなたの中には金鉱があり、そこから、栄光に満ち、喜びに満ち、豊かに人生を生きるために必要なすべてを取り出すことができる。
+  category: insight
+  keywords:
+  - infinity
+  - abundance
+  - perception
+  - vision
+  - gold
+  - joy
+  - open
+  context: null
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: null
+    earliest_print_source: The Power of Your Subconscious Mind, Joseph Murphy, 1963
+    notes: This is Joseph Murphy's opening move in The Power of Your Subconscious Mind, from the first chapter, titled 'The Treasure House Within You.' Both the 'infinite riches / mental eyes / treasure house of infinity' sentence and the 'gold mine within you' sentence are characteristic of that chapter and I recall them there. Confidence held at 0.85 rather than higher because I am recalling the chapter, not a verified page.
+    reviewed_by_human: false
+connections:
+- 概念大全候補：無限、豊かさ、潜在意識、宝物庫、喜び
+- 気づき大全候補：あなたの中の金鉱、心の目を開くこと
+- 哲学大全候補：ジョセフ・マーフィー
