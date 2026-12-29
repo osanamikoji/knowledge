@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/oscar-wilde.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ／ナミナミ（q_1098追加分）
+# 訳者: コジコジ／ナミナミ（q_1098追加分）／コジコジ（q_1103追加分）
 author: Oscar Wilde
 author_normalized_key: oscar-wilde
 tradition: null
@@ -43,6 +43,27 @@ quotes:
     earliest_print_source: '''The Critic as Artist'', in Intentions, Oscar Wilde, 1891'
     notes: 'Genuine Wilde, from the Gilbert-Ernest dialogue in The Critic as Artist. Note the wording drift: Wilde''s sentence ends ''an unbiased opinion is always absolutely valueless,'' not ''always useless.'' Recommend restoring ''absolutely valueless'' if the corpus wants the authorial text. Source itself is not in doubt.'
     reviewed_by_human: false
+- id: q_1103
+  slug: null
+  text: There is nothing that will cure the senses but the soul, and nothing that will cure the soul but the senses.
+  text_ja: 感覚を癒せるのは魂だけであり、魂を癒せるのは感覚だけである。
+  category: spirit
+  keywords:
+  - soul
+  - senses
+  - cure
+  - nothing
+  context: Author, British
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Oscar_Wilde
+    earliest_print_source: The Picture of Dorian Gray, Oscar Wilde, 1890/1891
+    notes: Genuine Wilde, spoken by Lord Henry Wotton in Chapter 2. The canonical wording runs '...nothing can cure the soul but the senses, just as nothing can cure the senses but the soul.' The record here reverses the clauses and substitutes 'there is nothing that will cure' — same sentence, loosely requoted. Recommend restoring Wilde's wording.
+    reviewed_by_human: false
 connections:
 - 概念大全候補：誘惑、抵抗、屈服
 - 気づき大全候補：誘惑以外のすべてに抵抗できる
@@ -50,3 +71,6 @@ connections:
 - 概念大全候補（q_1098）：偏見、意見、興味、公平さ
 - 気づき大全候補（q_1098）：興味のないことだけ公平になれる
 - 哲学大全候補（q_1098）：オスカー・ワイルド
+- 概念大全候補（q_1103）：魂、感覚、癒し
+- 気づき大全候補（q_1103）：魂と感覚は互いを癒す
+- 哲学大全候補（q_1103）：オスカー・ワイルド
