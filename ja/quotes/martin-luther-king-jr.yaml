@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/martin-luther-king-jr.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ（既存分）／ナミナミ（q_0177追加分）／チョチョ（q_0152追加分）／ナミナミ（q_0156追加分）
+# 訳者: コジコジ（既存分）／ナミナミ（q_0177追加分）／チョチョ（q_0152追加分）／ナミナミ（q_0156追加分）／コジコジ（q_0151追加分）
 author: Martin Luther King Jr.
 author_normalized_key: martin-luther-king-jr
 tradition: null
@@ -113,6 +113,27 @@ quotes:
     earliest_print_source: '''I''ve Been to the Mountaintop'', Mason Temple, Memphis, 3 April 1968'
     notes: 'King said this in his final speech, ''I''ve Been to the Mountaintop,'' the night before his assassination: ''Only when it is dark enough can you see the stars.'' Worth noting for the corpus that King was invoking an older aphorism, commonly credited to the historian Charles A. Beard and sometimes loosely to Emerson; King is the popularizer rather than the originator of the thought, but the utterance attributed to him is genuine.'
     reviewed_by_human: false
+- id: q_0151
+  slug: null
+  text: I have decided to stick with love. Hate is too great a burden to bear.
+  text_ja: 私は愛に留まることに決めた。憎しみは、担うにはあまりに重い荷である。
+  category: insight
+  keywords:
+  - love
+  - hate
+  - decide
+  - compassion
+  context: Christian
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.88
+    wikiquote_url: https://en.wikiquote.org/wiki/Martin_Luther_King,_Jr.
+    earliest_print_source: '''Where Do We Go from Here?'', SCLC Presidential Address, Atlanta, 16 August 1967'
+    notes: Authentic King. He used the formulation more than once - it appears in the 1967 SCLC presidential address 'Where Do We Go from Here?' and in adjacent sermons on love and nonviolence ('Loving Your Enemies'; the 1967 Christmas sermon on peace). Attribution is not in question; the specific occasion cited is the one I am most confident of.
+    reviewed_by_human: false
 connections:
 - 概念大全候補：愛、憎しみ、暴力、非暴力、奉仕、恵み、偉大さ
 - 気づき大全候補：闇と光、悪の連鎖反応、奉仕による偉大さ
@@ -126,3 +147,6 @@ connections:
 - 概念大全候補（q_0156）：闇、星、希望
 - 気づき大全候補（q_0156）：暗くなって見える星
 - 哲学大全候補（q_0156）：マーティン・ルーサー・キング・ジュニア
+- 概念大全候補（q_0151）：愛、憎しみ、決断、非暴力
+- 気づき大全候補（q_0151）：憎しみは重すぎる荷
+- 哲学大全候補（q_0151）：マーティン・ルーサー・キング・ジュニア
