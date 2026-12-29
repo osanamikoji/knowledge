@@ -1,70 +1,117 @@
 # 元の所在: osanamikoji/knowledge quotes/seng-tsan-third-zen-patriarch.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: ムゼムゼ／ナミナミ（q_1261・q_1260追加分）
-author: "Seng T'san, Third Zen Patriarch"
+# 訳者: ムゼムゼ／ナミナミ（q_1261・q_1260追加分）／コジコジ（q_1262追加分）
+author: Seng T'san, Third Zen Patriarch
 author_normalized_key: seng-tsan-third-zen-patriarch
 tradition: buddhism
 era: null
 gender: M
 quotes:
-  - id: q_1259
-    slug: null
-    text: "When the mind exists undisturbed in the Way, nothing in the world can offend, and when a thing can no longer offend, it ceases to exist in the old way... If you wish to move in the One Way do not dislike even the world of senses and ideas. Indeed, to accept them fully is identical with true Enlightenment."
-    text_ja: "心が道のうちに乱されずに存在するとき、世界の何ものも人を損なうことはできず、事物がもはや損なうことができなくなるとき、それは古い仕方では存在しなくなる……一つの道を進みたいなら、感覚と観念の世界さえ嫌ってはならない。実際、それらを完全に受け入れることは、真の悟りと同一である。"
-    category: spirit
-    keywords: [enlightenment, "true", self, mind, world, offend, existence, dislike, senses, ideas, thoughts, acceptance, zen, buddhism]
-    context: "Buddhism, Zen"
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.85
-      wikiquote_url: null
-      earliest_print_source: "Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century; English wording from the Richard B. Clarke translation"
-      notes: "Both halves are from the Hsin Hsin Ming, and the phrasing matches the Richard B. Clarke translation, which is the version that dominates English circulation. The traditional ascription to Sengcan, the Third Chan/Zen Patriarch, is standard but scholarly consensus doubts he actually wrote it — the text is generally dated after his lifetime. So: the document is real and the quote is genuinely in it; the named author is traditional rather than established. The two sentences are also non-adjacent in the poem and have been stitched with an ellipsis."
-      reviewed_by_human: false
-  - id: q_1261
-    slug: null
-    text: "No yesterday, no tomorrow, and no today."
-    text_ja: "昨日もなく、明日もなく、今日もない。"
-    category: spirit
-    keywords: [zen, time, now, past, future]
-    context: "Buddhism, Zen"
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.8
-      wikiquote_url: null
-      earliest_print_source: "Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century; English wording from the Richard B. Clarke translation"
-      notes: "The closing lines of the Hsin Hsin Ming in Clarke's translation run 'Words! The Way is beyond language, for in it there is no yesterday, no tomorrow, no today.' The quote is that ending stripped of its frame, which makes it read as a standalone aphorism rather than the conclusion of an argument about the limits of language. Source is solid; the isolation changes the sense somewhat. Traditional-ascription caveat applies as in q_1259."
-      reviewed_by_human: false
-  - id: q_1260
-    slug: null
-    text: "To set up what you like against what you don't like - this is the disease of the mind."
-    text_ja: "好きなものを嫌いなものに対置すること――これが心の病である。"
-    category: spirit
-    keywords: [zen, disease, mind, preferences]
-    context: "Buddhism, Zen"
-    favorite: false
-    source_work: null
-    source_section: null
-    provenance:
-      status: verified
-      confidence: 0.85
-      wikiquote_url: null
-      earliest_print_source: "Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century; English wording from the Richard B. Clarke translation"
-      notes: "From the opening passage of the Hsin Hsin Ming, following 'The Great Way is not difficult for those who have no preferences' and 'If you wish to see the truth then hold no opinions for or against anything.' The line renders the Chinese 違順相爭 是為心病. Same caveat as q_1259: authorship by Sengcan is the traditional ascription, not a scholarly one."
-      reviewed_by_human: false
+- id: q_1259
+  slug: null
+  text: When the mind exists undisturbed in the Way, nothing in the world can offend, and when a thing can no longer offend, it ceases to exist in the old way... If you wish to move in the One Way do not dislike even the world of senses and ideas. Indeed, to accept them fully is identical with true Enlightenment.
+  text_ja: 心が道のうちに乱されずに存在するとき、世界の何ものも人を損なうことはできず、事物がもはや損なうことができなくなるとき、それは古い仕方では存在しなくなる……一つの道を進みたいなら、感覚と観念の世界さえ嫌ってはならない。実際、それらを完全に受け入れることは、真の悟りと同一である。
+  category: spirit
+  keywords:
+  - enlightenment
+  - 'true'
+  - self
+  - mind
+  - world
+  - offend
+  - existence
+  - dislike
+  - senses
+  - ideas
+  - thoughts
+  - acceptance
+  - zen
+  - buddhism
+  context: Buddhism, Zen
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: null
+    earliest_print_source: Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century; English wording from the Richard B. Clarke translation
+    notes: 'Both halves are from the Hsin Hsin Ming, and the phrasing matches the Richard B. Clarke translation, which is the version that dominates English circulation. The traditional ascription to Sengcan, the Third Chan/Zen Patriarch, is standard but scholarly consensus doubts he actually wrote it — the text is generally dated after his lifetime. So: the document is real and the quote is genuinely in it; the named author is traditional rather than established. The two sentences are also non-adjacent in the poem and have been stitched with an ellipsis.'
+    reviewed_by_human: false
+- id: q_1261
+  slug: null
+  text: No yesterday, no tomorrow, and no today.
+  text_ja: 昨日もなく、明日もなく、今日もない。
+  category: spirit
+  keywords:
+  - zen
+  - time
+  - now
+  - past
+  - future
+  context: Buddhism, Zen
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.8
+    wikiquote_url: null
+    earliest_print_source: Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century; English wording from the Richard B. Clarke translation
+    notes: The closing lines of the Hsin Hsin Ming in Clarke's translation run 'Words! The Way is beyond language, for in it there is no yesterday, no tomorrow, no today.' The quote is that ending stripped of its frame, which makes it read as a standalone aphorism rather than the conclusion of an argument about the limits of language. Source is solid; the isolation changes the sense somewhat. Traditional-ascription caveat applies as in q_1259.
+    reviewed_by_human: false
+- id: q_1260
+  slug: null
+  text: To set up what you like against what you don't like - this is the disease of the mind.
+  text_ja: 好きなものを嫌いなものに対置すること――これが心の病である。
+  category: spirit
+  keywords:
+  - zen
+  - disease
+  - mind
+  - preferences
+  context: Buddhism, Zen
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: null
+    earliest_print_source: Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century; English wording from the Richard B. Clarke translation
+    notes: 'From the opening passage of the Hsin Hsin Ming, following ''The Great Way is not difficult for those who have no preferences'' and ''If you wish to see the truth then hold no opinions for or against anything.'' The line renders the Chinese 違順相爭 是為心病. Same caveat as q_1259: authorship by Sengcan is the traditional ascription, not a scholarly one.'
+    reviewed_by_human: false
+- id: q_1262
+  slug: null
+  text: Don't seek reality, just put an end to opinions.
+  text_ja: 現実を求めるな。ただ意見に終止符を打て。
+  category: spirit
+  keywords:
+  - zen
+  - opinion
+  - reality
+  - end
+  context: Buddhism, Zen
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.8
+    wikiquote_url: null
+    earliest_print_source: Hsin Hsin Ming (Verses on the Faith Mind), traditionally ascribed to Jianzhi Sengcan, c. 6th-7th century
+    notes: A well-known line of the Hsin Hsin Ming. Clarke renders it 'Do not search for the truth; only cease to cherish opinions'; the 'Don't seek reality, just put an end to opinions' wording comes from a different English translation of the same passage, which I cannot pin to a specific translator from memory. The underlying text and the ascription are the same as for q_1259 through q_1261.
+    reviewed_by_human: false
 connections:
-  - "概念大全候補：心、道、悟り、受容"
-  - "気づき大全候補：損なうことのできない心、感覚と観念を受け入れること"
-  - "哲学大全候補：僧璨、信心銘"
-  - "概念大全候補：時間、現在、過去、未来、禅、言語の限界"
-  - "気づき大全候補：昨日も明日も今日もない"
-  - "哲学大全候補：僧璨、信心銘"
-  - "概念大全候補：好悪、選り好み、心の病、禅、意見"
-  - "気づき大全候補：好きと嫌いを対置することが心の病"
-  - "哲学大全候補：僧璨、信心銘"
+- 概念大全候補：心、道、悟り、受容
+- 気づき大全候補：損なうことのできない心、感覚と観念を受け入れること
+- 哲学大全候補：僧璨、信心銘
+- 概念大全候補：時間、現在、過去、未来、禅、言語の限界
+- 気づき大全候補：昨日も明日も今日もない
+- 哲学大全候補：僧璨、信心銘
+- 概念大全候補：好悪、選り好み、心の病、禅、意見
+- 気づき大全候補：好きと嫌いを対置することが心の病
+- 哲学大全候補：僧璨、信心銘
+- 概念大全候補（q_1262）：意見、現実、禅、信心銘
+- 気づき大全候補（q_1262）：意見をやめること、真理を探すな
+- 哲学大全候補（q_1262）：僧璨、信心銘
