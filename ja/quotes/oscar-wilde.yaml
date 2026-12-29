@@ -64,6 +64,26 @@ quotes:
     earliest_print_source: The Picture of Dorian Gray, Oscar Wilde, 1890/1891
     notes: Genuine Wilde, spoken by Lord Henry Wotton in Chapter 2. The canonical wording runs '...nothing can cure the soul but the senses, just as nothing can cure the senses but the soul.' The record here reverses the clauses and substitutes 'there is nothing that will cure' — same sentence, loosely requoted. Recommend restoring Wilde's wording.
     reviewed_by_human: false
+- id: q_1099
+  slug: null
+  text: I can resist everything except temptation.
+  text_ja: 誘惑以外のすべてに抵抗できる。
+  category: humor
+  keywords:
+  - resistance
+  - temptation
+  - discipline
+  context: Author, British
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Oscar_Wilde
+    earliest_print_source: Lady Windermere's Fan, Oscar Wilde, 1892 - Act I
+    notes: 'One of the securest Wilde attributions there is: Lord Darlington''s line in Act I of Lady Windermere''s Fan, in reply to Lady Windermere''s ''You have a great many ideals.'' Quoted accurately and complete.'
+    reviewed_by_human: false
 connections:
 - 概念大全候補：誘惑、抵抗、屈服
 - 気づき大全候補：誘惑以外のすべてに抵抗できる
@@ -74,3 +94,6 @@ connections:
 - 概念大全候補（q_1103）：魂、感覚、癒し
 - 気づき大全候補（q_1103）：魂と感覚は互いを癒す
 - 哲学大全候補（q_1103）：オスカー・ワイルド
+- 概念大全候補（q_1099）：誘惑、抵抗
+- 気づき大全候補（q_1099）：誘惑以外のすべてに抵抗できる。
+- 哲学大全候補（q_1099）：Oscar Wilde
