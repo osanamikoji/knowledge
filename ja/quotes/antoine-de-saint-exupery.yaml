@@ -1,0 +1,36 @@
+# 元の所在: osanamikoji/knowledge quotes/antoine-de-saint-exupery.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: コジコジ
+author: Antoine de Saint-Exupery
+author_normalized_key: antoine-de-saint-exupery
+tradition: null
+era: null
+gender: M
+quotes:
+- id: q_0339
+  slug: null
+  text: It is only with the heart that one can see rightly; what is essential is invisible to the eye.
+  text_ja: 心で見なければ、ものごとはよく見えない。大切なことは、目には見えない。
+  category: insight
+  keywords:
+  - vision
+  - eye
+  - sight
+  - heart
+  - essence
+  - invisible
+  context: Author, French
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.97
+    wikiquote_url: https://en.wikiquote.org/wiki/Antoine_de_Saint-Exup%C3%A9ry
+    earliest_print_source: Le Petit Prince (The Little Prince), Antoine de Saint-Exupery, 1943, ch. XXI
+    notes: 'Primary source confirmed: the fox''s secret in chapter XXI of Le Petit Prince. Original French: ''On ne voit bien qu''avec le coeur. L''essentiel est invisible pour les yeux.'' The English wording here matches the common Katherine Woods-lineage rendering. Author name should carry the accent (Saint-Exupéry).'
+    reviewed_by_human: false
+connections:
+- 概念大全候補：心、見ること、本質、不可視
+- 気づき大全候補：大切なことは目に見えない
+- 哲学大全候補：サン＝テグジュペリ
