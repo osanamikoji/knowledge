@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/joseph-campbell.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: チョチョ／ナミナミ（q_0851追加分）
+# 訳者: チョチョ／ナミナミ（q_0851追加分）／コジコジ（q_0842追加分）
 author: Joseph Campbell
 author_normalized_key: joseph-campbell
 tradition: null
@@ -31,10 +31,16 @@ quotes:
     reviewed_by_human: false
 - id: q_0851
   slug: null
-  text: "The two worlds, the divine and the human... are actually one. The realm of the gods is a forgotten dimension of the world we know."
-  text_ja: "二つの世界、神的なものと人間的なものは……実際には一つである。神々の領域は、私たちが知る世界の忘れられた次元である。"
+  text: The two worlds, the divine and the human... are actually one. The realm of the gods is a forgotten dimension of the world we know.
+  text_ja: 二つの世界、神的なものと人間的なものは……実際には一つである。神々の領域は、私たちが知る世界の忘れられた次元である。
   category: spirit
-  keywords: [gods, divine, world, realm, human, forget]
+  keywords:
+  - gods
+  - divine
+  - world
+  - realm
+  - human
+  - forget
   context: null
   favorite: false
   source_work: null
@@ -42,9 +48,26 @@ quotes:
   provenance:
     status: verified
     confidence: 0.9
-    wikiquote_url: "https://en.wikiquote.org/wiki/Joseph_Campbell"
-    earliest_print_source: "The Hero with a Thousand Faces, Joseph Campbell, 1949"
-    notes: "I can place this in The Hero with a Thousand Faces, in the discussion of 'Master of the Two Worlds' in the Return section. The fuller passage runs roughly: 'The two worlds, the divine and the human, can be pictured only as distinct from each other... Nevertheless -- and here is a great key to the understanding of myth and symbol -- the two kingdoms are actually one. The realm of the gods is a forgotten dimension of the world we know.' The quote as given is an accurate ellipsis of that passage. I cannot state a page number from memory."
+    wikiquote_url: https://en.wikiquote.org/wiki/Joseph_Campbell
+    earliest_print_source: The Hero with a Thousand Faces, Joseph Campbell, 1949
+    notes: 'I can place this in The Hero with a Thousand Faces, in the discussion of ''Master of the Two Worlds'' in the Return section. The fuller passage runs roughly: ''The two worlds, the divine and the human, can be pictured only as distinct from each other... Nevertheless -- and here is a great key to the understanding of myth and symbol -- the two kingdoms are actually one. The realm of the gods is a forgotten dimension of the world we know.'' The quote as given is an accurate ellipsis of that passage. I cannot state a page number from memory.'
+    reviewed_by_human: false
+- id: q_0842
+  slug: null
+  text: The experience of eternity right here and now is the function of life. Heaven is not the place to have the experience; here is the place to have the experience.
+  text_ja: 永遠をまさにここで今経験すること、それが人生の働きである。天国はその経験をする場所ではない。ここが、その経験をする場所である。
+  category: insight
+  keywords: []
+  context: null
+  favorite: true
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.85
+    wikiquote_url: https://en.wikiquote.org/wiki/Joseph_Campbell
+    earliest_print_source: The Power of Myth, Joseph Campbell with Bill Moyers, 1988
+    notes: From the Moyers conversations, in the exchange on eternity as a dimension of here-and-now rather than an afterlife destination. The wording matches the book transcript as I know it. This is one of the Campbell lines that is genuinely his and genuinely sourceable, unlike several others in this batch.
     reviewed_by_human: false
 connections:
 - 概念大全候補：英雄、迷宮、冒険、神、存在の中心
@@ -53,3 +76,6 @@ connections:
 - 概念大全候補：神々、神的なもの、世界、二つの世界、次元
 - 気づき大全候補：神々の領域は忘れられた次元
 - 哲学大全候補：ジョーゼフ・キャンベル、千の顔をもつ英雄
+- 概念大全候補（q_0842）：永遠、現在、経験、天国
+- 気づき大全候補（q_0842）：永遠はここで今経験するもの
+- 哲学大全候補（q_0842）：ジョーゼフ・キャンベル
