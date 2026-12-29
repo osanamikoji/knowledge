@@ -1,6 +1,6 @@
 # 元の所在: osanamikoji/knowledge quotes/carl-sagan.yaml（担当の引用ID分のみ）
 # ライセンス: CC0
-# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）／チョチョ（q_0443追加分）／ナミナミ（q_0446追加分）／ナミナミ（q_0432追加分）／ナミナミ（q_0422追加分）／ナミナミ（q_0439追加分）／ナミナミ（q_0425追加分）／ナミナミ（q_0437追加分）
+# 訳者: コジコジ（既存分）／ナミナミ（q_0434・q_0448追加分）／チョチョ（q_0433追加分）／ムゼムゼ（q_0428・q_0429追加分）／ナミナミ（q_0431追加分）／チョチョ（q_0443追加分）／ナミナミ（q_0446追加分）／ナミナミ（q_0432追加分）／ナミナミ（q_0422追加分）／ナミナミ（q_0439追加分）／ナミナミ（q_0425追加分）／ナミナミ（q_0437追加分）／コジコジ（q_0417追加分）／コジコジ（q_0419追加分）
 author: Carl Sagan
 author_normalized_key: carl-sagan
 tradition: science
@@ -402,6 +402,47 @@ quotes:
     earliest_print_source: Cosmos, Carl Sagan, 1980, ch. 13 ('Who Speaks for Earth?')
     notes: From the closing chapter of Cosmos, in the passage beginning 'We are the local embodiment of a Cosmos grown to self-awareness.' Also spoken in the Cosmos television series (1980). One of the best-documented Sagan lines.
     reviewed_by_human: false
+- id: q_0417
+  slug: null
+  text: For me, it is far better to grasp the Universe as it really is than to persist in delusion, however satisfying and reassuring.
+  text_ja: 私にとって、どれほど満足でき安心できても、幻想にしがみつくより、宇宙をあるがままに掴む方がはるかに良い。
+  category: insight
+  keywords:
+  - universe
+  - delusion
+  - satisfaction
+  - perception
+  - reassurance
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.9
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: 'The Demon-Haunted World: Science as a Candle in the Dark, Carl Sagan, 1995'
+    notes: Genuine Sagan from 'The Demon-Haunted World' (1995), in the opening material where he sets out why he prefers reality to consolation. Wording matches the published text. This is one of his best-attested lines.
+    reviewed_by_human: false
+- id: q_0419
+  slug: null
+  text: If you wish to make an apple pie from scratch, you must first invent the universe.
+  text_ja: 一からアップルパイを作りたいなら、まず宇宙を発明しなければならない。
+  category: insight
+  keywords:
+  - universe
+  - invent
+  context: Scientist
+  favorite: false
+  source_work: null
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.95
+    wikiquote_url: https://en.wikiquote.org/wiki/Carl_Sagan
+    earliest_print_source: 'Cosmos: A Personal Voyage, episode 9, "The Lives of the Stars" (PBS, 1980); also Cosmos, Carl Sagan, Random House, 1980'
+    notes: Genuine and precisely worded. Sagan says it in episode 9 of the 1980 television series while making an apple pie, and the line appears in the companion book. About as well-documented as a Sagan quote gets.
+    reviewed_by_human: false
 connections:
 - 概念大全候補：宇宙、地球、責任、思いやり、謙虚さ
 - 気づき大全候補：淡い青い点、自己の重要性という妄想、唯一の家
@@ -439,3 +480,9 @@ connections:
 - 概念大全候補（q_0437）：宇宙、自己認識、知ること
 - 気づき大全候補（q_0437）：宇宙が自分を知る方法
 - 哲学大全候補（q_0437）：カール・セーガン
+- 概念大全候補（q_0417）：宇宙、幻想、現実
+- 気づき大全候補（q_0417）：慰めより現実を掴む
+- 哲学大全候補（q_0417）：カール・セーガン
+- 概念大全候補（q_0419）：宇宙、起源、物質
+- 気づき大全候補（q_0419）：アップルパイと宇宙の発明
+- 哲学大全候補（q_0419）：カール・セーガン
