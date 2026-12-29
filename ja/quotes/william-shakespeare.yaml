@@ -1,0 +1,30 @@
+# 元の所在: osanamikoji/knowledge quotes/william-shakespeare.yaml（担当の引用ID分のみ）
+# ライセンス: CC0
+# 訳者: コジコジ
+author: William Shakespeare
+author_normalized_key: william-shakespeare
+tradition: null
+era: null
+gender: M
+quotes:
+- id: q_1463
+  slug: null
+  text: The fool doth think he is wise, but the wise man knows himself to be a fool.
+  text_ja: 愚か者は自分を賢いと思い、賢者は自分が愚か者であることを知っている。
+  category: insight
+  keywords: []
+  context: null
+  favorite: false
+  source_work: sources/literature-shakespeare-as-you-like-it
+  source_section: null
+  provenance:
+    status: verified
+    confidence: 0.97
+    wikiquote_url: https://en.wikiquote.org/wiki/As_You_Like_It
+    earliest_print_source: As You Like It, William Shakespeare, c. 1599 (First Folio, 1623) — Act V, scene i, Touchstone
+    notes: Genuine Shakespeare, spoken by Touchstone to William. Text matches the received reading.
+    reviewed_by_human: false
+connections:
+- 概念大全候補（q_1463）：愚かさ、知恵、自己認識
+- 気づき大全候補（q_1463）：愚か者は自分を賢いと思い、賢者は自分が愚か者であることを知っている。
+- 哲学大全候補（q_1463）：William Shakespeare
